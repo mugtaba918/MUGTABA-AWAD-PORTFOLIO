@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | MUGTABA AWAD</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<style>
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+html { scroll-behavior: smooth; }
+
+
+body {
+  font-family: Inter, sans-serif;
+  background: #071321;
+  color: #edf7ff;
+  line-height: 1.7;
+}
+
+
+a { text-decoration: none; }
+
+
+.page {
+  width: min(1150px, 92%);
+  margin: auto;
+  padding: 35px 0 65px;
+}
+
+
+/* Navigation */
+
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 55px;
+}
+
+
+.logo {
+  color: #55dfff;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+
+.back-home {
+  color: #d8eaff;
+  border: 1px solid #31516a;
+  padding: 9px 17px;
+  border-radius: 30px;
+  transition: .3s;
+}
+
+
+.back-home:hover {
+  background: #55dfff;
+  color: #071321;
+}
+
+
+/* Hero */
+
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 35px;
+  align-items: center;
+  margin-bottom: 55px;
+}
+
+
+.eyebrow {
+  color: #55dfff;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+h1 {
+  font-size: clamp(42px, 7vw, 72px);
+  line-height: 1.1;
+  margin: 15px 0;
+}
+
+
+h1 span { color: #55dfff; }
+
+
+.role {
+  color: #a9c9dc;
+  margin-bottom: 18px;
+}
+
+
+.intro {
+  color: #b8cbd9;
+  max-width: 650px;
+  font-size: 14px;
+}
+
+
+.hero-card {
+  background: linear-gradient(145deg, #173b55, #0b1b2c);
+  border: 1px solid #28566d;
+  border-radius: 25px;
+  padding: 35px;
+  min-height: 250px;
+  box-shadow: 15px 20px 40px #0007;
+  transform: perspective(900px) rotateY(-7deg);
+  transition: .4s;
+}
+
+
+.hero-card:hover {
+  transform: perspective(900px) rotateY(0) translateY(-7px);
+  border-color: #55dfff;
+}
+
+
+.hero-card .symbol {
+  font-size: 48px;
+  color: #55dfff;
+}
+
+
+.hero-card h2 { margin: 15px 0; }
+
+
+.hero-card p {
+  color: #a9c9dc;
+  font-size: 14px;
+}
+
+
+/* Internal Navigation */
+
+
+.section-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px;
+  background: #0d2032;
+  border: 1px solid #1b3b51;
+  border-radius: 15px;
+  margin-bottom: 55px;
+}
+
+
+.section-nav a {
+  color: #bcd2df;
+  padding: 9px 15px;
+  border-radius: 9px;
+  font-size: 13px;
+  transition: .3s;
+}
+
+
+.section-nav a:hover {
+  background: #16435b;
+  color: #55dfff;
+}
+
+
+/* Sections */
+
+
+.section {
+  scroll-margin-top: 25px;
+  margin-bottom: 28px;
+  padding: 28px;
+  background: linear-gradient(145deg, #122b40, #0a1929);
+  border: 1px solid #23445b;
+  border-radius: 19px;
+  box-shadow: 10px 15px 30px #0004;
+  transition: .3s;
+}
+
+
+.section:hover {
+  border-color: #3c9ab6;
+  transform: translateY(-3px);
+}
+
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+
+.section-header h2 {
+  font-size: 21px;
+  color: #55dfff;
+}
+
+
+.toggle-btn {
+  background: #123d55;
+  color: #55dfff;
+  border: 1px solid #27647d;
+  border-radius: 9px;
+  padding: 9px 14px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+
+.toggle-btn:hover {
+  background: #55dfff;
+  color: #071321;
+}
+
+
+.section-content {
+  margin-top: 22px;
+  color: #b8cbd9;
+  font-size: 14px;
+}
+
+
+.section-content h3 {
+  color: #edf7ff;
+  margin: 15px 0 5px;
+  font-size: 17px;
+}
+
+
+.section-content p {
+  margin-bottom: 10px;
+}
+
+
+.section-content ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+
+.section-content li {
+  margin-bottom: 8px;
+}
+
+
+/* Download CV */
+
+
+.cv-card {
+  margin-top: 40px;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  background: linear-gradient(120deg, #123b53, #10243a);
+  border: 1px solid #39738c;
+}
+
+
+.cv-card h2 {
+  color: #55dfff;
+  margin-bottom: 10px;
+}
+
+
+.cv-card p {
+  color: #b8cbd9;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+
+.cv-button {
+  display: inline-block;
+  background: #55dfff;
+  color: #071321;
+  font-weight: 700;
+  padding: 12px 23px;
+  border-radius: 10px;
+  transition: .3s;
+}
+
+
+.cv-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px #55dfff55;
+}
+
+
+footer {
+  text-align: center;
+  color: #7893a7;
+  font-size: 12px;
+  margin-top: 55px;
+}
+
+
+@media(max-width: 750px) {
+  .hero { grid-template-columns: 1fr; }
+  .hero-card { transform: none; }
+  .section { padding: 20px; }
+  .section-header h2 { font-size: 17px; }
+}
+
+
+@media(prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+}
+</style>
+</head>
+
+
+<body>
+<main class="page">
+
+
+  <header class="topbar">
+    <div class="logo">MA.</div>
+    <a href="index.html" class="back-home">← Back to Home</a>
+  </header>
+
+
+  <section class="hero">
+    <div>
+      <div class="eyebrow">ABOUT ME</div>
+      <h1>Mugtaba <span>Awad</span></h1>
+
+
+      <div class="role">
+        Logistics Analyst | Production Planner | Data Center Operations
+      </div>
+
+
+      <p class="intro">
+        I am a Data Science graduate with professional experience in
+        logistics, production, inventory management, and data center
+        operations. Currently working as a Team Lead at GXO Logistics.
+        I combine hands-on industry experience with an analytical
+        approach to solving operational challenges.
+      </p>
+    </div>
+
+
+    <div class="hero-card">
+      <div class="symbol">◈</div>
+      <h2>Experience Meets Analytics</h2>
+      <p>
+        Combining industry experience and academic knowledge
+        to support better decisions and more efficient operations.
+      </p>
+    </div>
+  </section>
+
+
+  <nav class="section-nav" aria-label="About page sections">
+    <a href="#personal">Personal</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#goals">Career Goals</a>
+  </nav>
+
+
+  <section class="section" id="personal">
+    <div class="section-header">
+      <h2>01. Personal Information</h2>
+      <button class="toggle-btn" aria-expanded="true">Hide Details</button>
+    </div>
+    <div class="section-content">
+      <p><strong>Name:</strong> Mugtaba Awad</p>
+      <p><strong>Professional Focus:</strong> Logistics, Production Planning, and Data Center Operations</p>
+      <p>
+        A Data Science graduate with a background in Management
+        Information Systems and practical experience in production
+        and logistics environments.
+      </p>
+    </div>
+  </section>
+
+
+  <section class="section" id="education">
+    <div class="section-header">
+      <h2>02. Education</h2>
+      <button class="toggle-btn" aria-expanded="true">Hide Details</button>
+    </div>
+    <div class="section-content">
+      <h3>Bellevue University</h3>
+      <p>Bachelor of Science in Data Science</p>
+      <p>Graduated: January 2026 | GPA: 3.60</p>
+
+
+      <h3>University of Sudan</h3>
+      <p>Bachelor's Degree in Management Information Systems (MIS)</p>
+    </div>
+  </section>
+
+
+  <section class="section" id="experience">
+    <div class="section-header">
+      <h2>03. Professional Experience</h2>
+      <button class="toggle-btn" aria-expanded="true">Hide Details</button>
+    </div>
+    <div class="section-content">
+      <h3>GXO Logistics — Data Center Team Lead</h3>
+      <p>
+        Supporting data center logistics, inventory coordination,
+        material movement, inbound activities, team coordination,
+        and operational reporting.
+      </p>
+
+
+      <h3>Fiserv — Production Monitor</h3>
+      <p>
+        Four years of experience supporting production activities
+        in a high-volume manufacturing environment, monitoring
+        workflow and helping maintain productivity and daily targets.
+        Trained more than six new employees.
+      </p>
+    </div>
+  </section>
+
+
+  <section class="section" id="achievements">
+    <div class="section-header">
+      <h2>04. Achievements</h2>
+      <button class="toggle-btn" aria-expanded="true">Hide Details</button>
+    </div>
+    <div class="section-content">
+      <h3>Best of the Best Award</h3>
+      <p>
+        Received this recognition three times for performance,
+        productivity, and attendance at Fiserv.
+      </p>
+      <h3>Employee Training</h3>
+      <p>
+        Trained more than six new employees in production
+        procedures and daily workflow.
+      </p>
+    </div>
+  </section>
+
+
+  <section class="section" id="goals">
+    <div class="section-header">
+      <h2>05. Career Goals</h2>
+      <button class="toggle-btn" aria-expanded="true">Hide Details</button>
+    </div>
+    <div class="section-content">
+      <p>
+        My goal is to continue growing in logistics, production
+        planning, and supply chain analytics. I aim to combine
+        my operational experience and academic background to
+        help organizations improve material flow, make better
+        decisions, and build more efficient operations.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Mugtaba Awad. All Rights Reserved.
+  </footer>
+
+
+</main>
+
+
+<script>
+document.querySelectorAll(".toggle-btn").forEach(function(button) {
+  button.addEventListener("click", function() {
+    const section = button.closest(".section");
+    const content = section.querySelector(".section-content");
+    const isExpanded = button.getAttribute("aria-expanded") === "true";
+
+
+    content.hidden = isExpanded;
+    button.setAttribute("aria-expanded", String(!isExpanded));
+    button.textContent = isExpanded ? "Show Details" : "Hide Details";
+  });
+});
+</script>
+
+
+</body>
+</html>

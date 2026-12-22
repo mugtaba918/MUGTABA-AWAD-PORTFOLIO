@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills | Mugtaba Awad</title>
+
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+<style>
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+html { scroll-behavior: smooth; }
+
+
+body {
+  font-family: 'Inter', sans-serif;
+  background:
+    radial-gradient(circle at 10% 10%, #123b59, transparent 30%),
+    radial-gradient(circle at 90% 80%, #073b4c, transparent 30%),
+    #071321;
+  color: #edf7ff;
+  min-height: 100vh;
+}
+
+
+.page {
+  width: min(1200px, 92%);
+  margin: auto;
+  padding: 35px 0 70px;
+}
+
+
+a { text-decoration: none; }
+
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 65px;
+}
+
+
+.logo {
+  color: #55dfff;
+  font-size: 23px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+
+.back-home {
+  color: #d8eaff;
+  border: 1px solid #31516a;
+  padding: 10px 18px;
+  border-radius: 30px;
+  transition: .3s;
+}
+
+
+.back-home:hover {
+  background: #55dfff;
+  color: #071321;
+}
+
+
+.hero {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+
+.eyebrow {
+  color: #55dfff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+
+.hero h1 {
+  font-size: clamp(40px, 7vw, 65px);
+  margin-bottom: 18px;
+}
+
+
+.hero h1 span { color: #55dfff; }
+
+
+.hero p {
+  max-width: 720px;
+  margin: auto;
+  color: #a9c9dc;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+
+.skill-section {
+  margin-top: 55px;
+}
+
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+
+.section-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  background: #123b53;
+  border: 1px solid #27647d;
+  color: #55dfff;
+  font-size: 23px;
+}
+
+
+.section-heading h2 {
+  font-size: 23px;
+}
+
+
+.section-heading p {
+  color: #8eabba;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+
+.skill-card {
+  position: relative;
+  min-height: 190px;
+  padding: 25px;
+  overflow: hidden;
+  border: 1px solid rgba(85,223,255,.2);
+  border-radius: 19px;
+  background: linear-gradient(145deg, #142f47, #091a2b);
+  box-shadow: 10px 15px 30px rgba(0,0,0,.3);
+  transition: .35s ease;
+  transform-style: preserve-3d;
+}
+
+
+.skill-card::after {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  right: -55px;
+  bottom: -65px;
+  border-radius: 50%;
+  background: rgba(85,223,255,.08);
+  filter: blur(5px);
+}
+
+
+.skill-card:hover {
+  transform: perspective(800px) rotateX(4deg) rotateY(-4deg) translateY(-8px);
+  border-color: #55dfff;
+  box-shadow: 0 18px 40px rgba(0,190,240,.15);
+}
+
+
+.skill-symbol {
+  width: 53px;
+  height: 53px;
+  display: grid;
+  place-items: center;
+  background: rgba(85,223,255,.1);
+  border: 1px solid rgba(85,223,255,.3);
+  border-radius: 15px;
+  color: #55dfff;
+  font-size: 27px;
+  margin-bottom: 18px;
+}
+
+
+.skill-card h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+
+.skill-card p {
+  color: #a9c0d0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+
+footer {
+  text-align: center;
+  color: #7893a7;
+  font-size: 12px;
+  margin-top: 50px;
+}
+
+
+@media(max-width: 850px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media(max-width: 550px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+
+  .topbar {
+    margin-bottom: 45px;
+  }
+
+
+  .skill-card {
+    min-height: 160px;
+  }
+}
+
+
+@media(prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    transition: none !important;
+  }
+}
+</style>
+</head>
+
+
+<body>
+
+
+<main class="page">
+
+
+  <header class="topbar">
+    <div class="logo">MA.</div>
+    <a href="index.html" class="back-home">← Back to Home</a>
+  </header>
+
+
+  <section class="hero">
+    <div class="eyebrow">MY PROFESSIONAL CAPABILITIES</div>
+    <h1>My <span>Skills</span></h1>
+    <p>
+      A combination of data analytics, logistics, production,
+      and data center operations capabilities developed through
+      academic education, professional experience, and practical projects.
+    </p>
+  </section>
+
+
+  <!-- DATA ANALYTICS -->
+  <section class="skill-section">
+
+
+    <div class="section-heading">
+      <div class="section-icon">📊</div>
+      <div>
+        <h2>Data Analytics & Reporting</h2>
+        <p>Data analysis, visualization, and business reporting</p>
+      </div>
+    </div>
+
+
+    <div class="skills-grid">
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">📈</div>
+        <h3>Power BI</h3>
+        <p>
+          Interactive dashboards, KPI reporting, data visualization,
+          and business insights.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">📗</div>
+        <h3>Microsoft Excel</h3>
+        <p>
+          Data organization, spreadsheets, pivot tables,
+          reporting, and operational tracking.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">🗄️</div>
+        <h3>SQL</h3>
+        <p>
+          Database querying, data extraction,
+          filtering, and analysis.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">📉</div>
+        <h3>Tableau</h3>
+        <p>
+          Data visualization and presentation
+          of analytical findings.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">🧹</div>
+        <h3>Data Cleaning</h3>
+        <p>
+          Data preparation, quality checks,
+          organization, and transformation.
+        </p>
+      </article>
+
+
+    </div>
+  </section>
+
+
+  <!-- LOGISTICS -->
+  <section class="skill-section">
+
+
+    <div class="section-heading">
+      <div class="section-icon">📦</div>
+      <div>
+        <h2>Logistics & Supply Chain</h2>
+        <p>Material flow, inventory, and warehouse coordination</p>
+      </div>
+    </div>
+
+
+    <div class="skills-grid">
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">📦</div>
+        <h3>Inventory Management</h3>
+        <p>
+          Inventory monitoring, material availability,
+          stock tracking, and coordination.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">🚚</div>
+        <h3>Material Flow</h3>
+        <p>
+          Material movement, inbound coordination,
+          and workflow monitoring.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">🏭</div>
+        <h3>Production Planning</h3>
+        <p>
+          Production workflow awareness,
+          task coordination, and productivity monitoring.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">📋</div>
+        <h3>Warehouse Operations</h3>
+        <p>
+          Warehouse coordination, material organization,
+          and operational support.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">🔍</div>
+        <h3>Material Tracking</h3>
+        <p>
+          Material identification, search activities,
+          and availability follow-up.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">⚙️</div>
+        <h3>Process Improvement</h3>
+        <p>
+          Identifying workflow delays,
+          operational bottlenecks, and improvement opportunities.
+        </p>
+      </article>
+
+
+    </div>
+  </section>
+
+
+  <!-- DATA CENTER -->
+  <section class="skill-section">
+
+
+    <div class="section-heading">
+      <div class="section-icon">🖥️</div>
+      <div>
+        <h2>Data Center Operations</h2>
+        <p>Operational coordination and material support</p>
+      </div>
+    </div>
+
+
+    <div class="skills-grid">
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">🖥️</div>
+        <h3>Data Center Logistics</h3>
+        <p>
+          Supporting logistics activities
+          in a data center environment.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">🔧</div>
+        <h3>Asset Coordination</h3>
+        <p>
+          Supporting equipment and asset
+          identification and coordination.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">📥</div>
+        <h3>Inbound Operations</h3>
+        <p>
+          Receiving coordination, incoming materials,
+          and shipment follow-up.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">👥</div>
+        <h3>Team Leadership</h3>
+        <p>
+          Team coordination, employee support,
+          and daily work organization.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">📑</div>
+        <h3>Operational Reporting</h3>
+        <p>
+          Monitoring activities and communicating
+          operational updates and reports.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">🦺</div>
+        <h3>Safety Awareness</h3>
+        <p>
+          Workplace safety awareness,
+          hazard identification, and safe work practices.
+        </p>
+      </article>
+
+
+    </div>
+  </section>
+
+
+  <!-- PROFESSIONAL -->
+  <section class="skill-section">
+
+
+    <div class="section-heading">
+      <div class="section-icon">🤝</div>
+      <div>
+        <h2>Professional Skills</h2>
+        <p>Workplace communication and professional development</p>
+      </div>
+    </div>
+
+
+    <div class="skills-grid">
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">👥</div>
+        <h3>Employee Training</h3>
+        <p>
+          Training and supporting new employees
+          in production and workplace procedures.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">💬</div>
+        <h3>Communication</h3>
+        <p>
+          Sharing information and coordinating
+          with team members and management.
+        </p>
+      </article>
+
+
+      <article class="skill-card">
+        <div class="skill-symbol">🧩</div>
+        <h3>Problem Solving</h3>
+        <p>
+          Identifying operational challenges
+          and working toward practical solutions.
+        </p>
+      </article>
+
+
+    </div>
+  </section>
+
+
+  <footer>
+    © 2026 Mugtaba Awad. All Rights Reserved.
+  </footer>
+
+
+</main>
+
+
+</body>
+</html>

@@ -1,0 +1,1382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Material Searching and Lost Time Optimization - Data Center Logistics Analytics Project by Mugtaba Awad.">
+<title>Material Searching & Lost Time Optimization | Mugtaba Awad</title>
+
+
+<style>
+:root {
+    --bg: #071426;
+    --panel: #10243b;
+    --panel2: #142d47;
+    --cyan: #39d5ff;
+    --text: #e8f1ff;
+    --muted: #b9c9dc;
+    --border: #254764;
+}
+
+
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html { scroll-behavior: smooth; }
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+
+header {
+    padding: 20px 0;
+    background: #091a2e;
+    border-bottom: 1px solid var(--border);
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.logo {
+    color: var(--cyan);
+    font-size: 19px;
+    font-weight: bold;
+}
+
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+
+nav a:hover { color: var(--cyan); }
+
+
+.hero {
+    padding: 85px 0 70px;
+    background: linear-gradient(135deg, #071426, #102d49);
+}
+
+
+.tag {
+    color: var(--cyan);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+h1 {
+    font-size: clamp(34px, 5vw, 55px);
+    line-height: 1.2;
+    margin: 20px 0;
+    max-width: 950px;
+}
+
+
+.hero p {
+    max-width: 850px;
+    color: var(--muted);
+    font-size: 18px;
+}
+
+
+.hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+
+.meta-item {
+    padding: 8px 14px;
+    border: 1px solid #315775;
+    border-radius: 20px;
+    color: #b9d8eb;
+    font-size: 13px;
+}
+
+
+.section {
+    padding: 55px 0;
+    border-bottom: 1px solid #183653;
+}
+
+
+.section h2 {
+    color: var(--cyan);
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+
+.section h3 {
+    color: var(--cyan);
+    margin: 20px 0 10px;
+}
+
+
+.section-intro {
+    color: var(--muted);
+    max-width: 900px;
+    margin-bottom: 25px;
+}
+
+
+.content {
+    max-width: 950px;
+    color: #c5d3e5;
+}
+
+
+.content p { margin-bottom: 15px; }
+
+
+ul, ol {
+    padding-left: 22px;
+    color: #c5d3e5;
+}
+
+
+li { margin-bottom: 10px; }
+
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+    margin-top: 25px;
+}
+
+
+.card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    transition: .3s;
+}
+
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: var(--cyan);
+}
+
+
+.card h3 {
+    color: var(--cyan);
+    font-size: 17px;
+    margin: 0 0 10px;
+}
+
+
+.card p {
+    color: #c5d3e5;
+    font-size: 14px;
+}
+
+
+.metric {
+    font-size: 29px;
+    font-weight: bold;
+    color: var(--cyan);
+}
+
+
+.metric-label {
+    color: #c5d3e5;
+    font-size: 13px;
+}
+
+
+.table-wrap {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 560px;
+    background: var(--panel);
+}
+
+
+th, td {
+    text-align: left;
+    padding: 13px;
+    border-bottom: 1px solid #29445e;
+}
+
+
+th {
+    color: var(--cyan);
+    background: var(--panel2);
+}
+
+
+td { color: #c5d3e5; }
+
+
+.notice {
+    background: var(--panel);
+    border-left: 4px solid var(--cyan);
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    color: #c5d3e5;
+}
+
+
+.warning { border-left-color: #e9b44c; }
+
+
+.formula {
+    background: #091a2e;
+    border: 1px solid var(--border);
+    padding: 14px;
+    border-radius: 8px;
+    margin: 12px 0;
+    color: #bdeaff;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+
+.flow {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-top: 25px;
+}
+
+
+.flow-step {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 17px;
+    text-align: center;
+}
+
+
+.flow-step strong {
+    display: block;
+    color: var(--cyan);
+    margin-bottom: 8px;
+}
+
+
+.flow-step span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+.dashboard-placeholder {
+    background: var(--panel);
+    border: 1px dashed var(--cyan);
+    border-radius: 12px;
+    padding: 35px 20px;
+    text-align: center;
+    color: var(--muted);
+    margin-top: 20px;
+}
+
+
+.dashboard-placeholder h3 { margin: 0 0 10px; }
+
+
+footer {
+    padding: 30px 0;
+    text-align: center;
+    color: #91a7bf;
+    font-size: 14px;
+}
+
+
+@media (max-width: 650px) {
+    nav {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+
+    nav a {
+        margin-left: 0;
+        margin-right: 12px;
+    }
+
+
+    .hero { padding: 55px 0; }
+    .section { padding: 40px 0; }
+}
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+<div class="container">
+<nav>
+    <div class="logo">MUGTABA AWAD</div>
+    <div>
+        <a href="../../index.html">Home</a>
+        <a href="../../blank.html?section=Projects">Projects</a>
+    </div>
+</nav>
+</div>
+</header>
+
+
+<main>
+
+
+<section class="hero">
+<div class="container">
+
+
+    <div class="tag">
+        Data Center Logistics | Material Tracking | Operations Analytics
+    </div>
+
+
+    <h1>Material Searching &amp; Lost Time Optimization</h1>
+
+
+    <p>
+        An operational analytics project focused on understanding why
+        employees spend time searching for materials, identifying
+        material-location visibility gaps, and developing data-driven
+        opportunities to reduce search delays and improve operational
+        productivity.
+    </p>
+
+
+    <div class="hero-meta">
+        <span class="meta-item">SAP Concepts</span>
+        <span class="meta-item">ERP</span>
+        <span class="meta-item">WMS</span>
+        <span class="meta-item">Power BI</span>
+        <span class="meta-item">Excel</span>
+        <span class="meta-item">SQL</span>
+        <span class="meta-item">Power Query</span>
+        <span class="meta-item">DAX</span>
+        <span class="meta-item">Synthetic Data</span>
+    </div>
+
+
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>1. Project Overview</h2>
+
+
+<div class="content">
+<p>
+This project investigates material searching activities and the
+operational time lost when employees cannot quickly locate required
+materials, cables, equipment, and supplies.
+</p>
+
+
+<p>
+The project examines the material retrieval journey, from receiving
+and identification to storage location assignment, inventory visibility,
+employee search activity, and material retrieval.
+</p>
+
+
+<p>
+The objective is to understand where search delays occur, identify
+potential causes, measure their operational impact, and recommend
+improvements using material tracking, organized storage information,
+and operational performance reporting.
+</p>
+
+
+<p>
+The analytical demonstration uses synthetic data and concepts related
+to SAP ERP and Warehouse Management Systems (WMS), with Excel, SQL,
+Power Query, and Power BI for data preparation and analysis.
+</p>
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>2. Business Problem</h2>
+
+
+<div class="content">
+<p>
+Employees working in material-intensive data center logistics
+operations depend on accurate information about where materials
+are stored and whether they are available.
+</p>
+
+
+<p>
+When materials are not properly identified, recorded, organized,
+or moved to their assigned locations, employees may spend additional
+time searching for them. This creates avoidable delays and can
+interrupt other operational tasks.
+</p>
+
+
+<p>The main problems explored include:</p>
+
+
+<ul>
+<li>Employees spending excessive time searching for materials.</li>
+<li>Materials being difficult to identify or locate.</li>
+<li>Unclear, incomplete, or outdated storage location information.</li>
+<li>Materials remaining in receiving areas instead of assigned storage locations.</li>
+<li>Boxes, trays, equipment, and supplies not being organized consistently.</li>
+<li>Material movement information not being easy to track.</li>
+<li>Unnecessary coordination and repeated searching.</li>
+<li>Limited visibility into material availability.</li>
+<li>Operational time lost while employees look for missing materials.</li>
+</ul>
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>3. Material Search Journey</h2>
+
+
+<p class="section-intro">
+The project follows the material retrieval journey to understand
+where information gaps or operational delays may occur.
+</p>
+
+
+<div class="flow">
+<div class="flow-step">
+<strong>01. Receiving</strong>
+<span>Material arrives at the receiving area.</span>
+</div>
+
+
+<div class="flow-step">
+<strong>02. Identification</strong>
+<span>Material ID, description, and order information are checked.</span>
+</div>
+
+
+<div class="flow-step">
+<strong>03. Putaway</strong>
+<span>Material is moved to an assigned storage location.</span>
+</div>
+
+
+<div class="flow-step">
+<strong>04. Location Recording</strong>
+<span>Storage location information is recorded and updated.</span>
+</div>
+
+
+<div class="flow-step">
+<strong>05. Material Search</strong>
+<span>Employee searches for the required material.</span>
+</div>
+
+
+<div class="flow-step">
+<strong>06. Retrieval</strong>
+<span>Material is located and retrieved for operational use.</span>
+</div>
+</div>
+
+
+<div class="notice">
+The workflow represents the process being analyzed. It is a project
+framework, not a claim that every material follows an identical route.
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>4. Operational Observations</h2>
+
+
+<p class="section-intro">
+Preliminary observations and estimates discussed for this project.
+They should not be interpreted as verified company-wide performance data.
+</p>
+
+
+<div class="cards">
+<div class="card">
+<div class="metric">60</div>
+<div class="metric-label">Workdays in the observation period</div>
+</div>
+
+
+<div class="card">
+<div class="metric">25–45 min</div>
+<div class="metric-label">Observed material search duration range</div>
+</div>
+
+
+<div class="card">
+<div class="metric">55 hrs</div>
+<div class="metric-label">Preliminary estimate of monthly search-related time loss</div>
+</div>
+
+
+<div class="card">
+<div class="metric">15 min</div>
+<div class="metric-label">Suggested travel-time allowance between tasks</div>
+</div>
+</div>
+
+
+<div class="notice warning">
+<strong>Important measurement note:</strong>
+The 60-workday observation period and 55-hour monthly estimate
+are retained as separate preliminary observations. The 55-hour
+estimate has not yet been recalculated using the full 60-day period.
+The 15-minute travel allowance is a separate task-planning assumption,
+not part of material search duration.
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>5. Project Objectives</h2>
+
+
+<div class="cards">
+<div class="card">
+<h3>Measure Search Duration</h3>
+<p>Record how long employees spend searching for required materials.</p>
+</div>
+
+
+<div class="card">
+<h3>Identify Location Gaps</h3>
+<p>Understand whether storage location information is accurate and available.</p>
+</div>
+
+
+<div class="card">
+<h3>Analyze Search Patterns</h3>
+<p>Identify materials, categories, and locations associated with longer searches.</p>
+</div>
+
+
+<div class="card">
+<h3>Understand Root Causes</h3>
+<p>Investigate possible reasons for repeated searching and material location problems.</p>
+</div>
+
+
+<div class="card">
+<h3>Measure Lost Time</h3>
+<p>Estimate the operational time consumed by material search activities.</p>
+</div>
+
+
+<div class="card">
+<h3>Improve Material Retrieval</h3>
+<p>Recommend better material identification, storage organization, and tracking.</p>
+</div>
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>6. Root Cause Analysis</h2>
+
+
+<p class="section-intro">
+The following are potential causes to investigate through the project
+data and operational process review. They are not all confirmed causes.
+</p>
+
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Potential Cause</th>
+<th>Operational Impact</th>
+<th>Analytical Approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Incorrect location records</td>
+<td>Employees search in the wrong areas.</td>
+<td>Compare recorded and verified locations where available.</td>
+</tr>
+<tr>
+<td>Unidentified materials</td>
+<td>Materials are harder to recognize.</td>
+<td>Review missing IDs and descriptions.</td>
+</tr>
+<tr>
+<td>Receiving and putaway delays</td>
+<td>Materials may remain outside assigned storage.</td>
+<td>Review receiving and movement status.</td>
+</tr>
+<tr>
+<td>Poor storage organization</td>
+<td>Employees spend longer locating materials.</td>
+<td>Analyze search duration by location and category.</td>
+</tr>
+<tr>
+<td>Incomplete tracking</td>
+<td>Employees have limited visibility into material location.</td>
+<td>Review movement and inventory records.</td>
+</tr>
+<tr>
+<td>Communication gaps</td>
+<td>Employees may repeat searches or ask multiple teams.</td>
+<td>Review search activity notes where available.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>7. Data Sources &amp; Dataset Structure</h2>
+
+
+<p class="section-intro">
+The analytical model is designed around seven synthetic CSV datasets.
+Each dataset supports a different part of the material search and
+retrieval process.
+</p>
+
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Dataset</th>
+<th>Purpose</th>
+<th>Example Fields</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Materials_Master.csv</td>
+<td>Material reference information.</td>
+<td>Material ID, description, category.</td>
+</tr>
+<tr>
+<td>Locations.csv</td>
+<td>Storage location reference.</td>
+<td>Location ID, area, location description.</td>
+</tr>
+<tr>
+<td>Teams.csv</td>
+<td>Synthetic team reference.</td>
+<td>Team ID, team name.</td>
+</tr>
+<tr>
+<td>Inventory_Snapshots.csv</td>
+<td>Inventory position.</td>
+<td>Material ID, location ID, quantity, minimum stock.</td>
+</tr>
+<tr>
+<td>Material_Movements.csv</td>
+<td>Movement history.</td>
+<td>Movement ID, material ID, source, destination, status.</td>
+</tr>
+<tr>
+<td>Material_Requests.csv</td>
+<td>Material request activity.</td>
+<td>Request ID, material ID, date, request status.</td>
+</tr>
+<tr>
+<td>Material_Search_Activities.csv</td>
+<td>Search activity measurement.</td>
+<td>Search date, duration, found status, team ID.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+<div class="notice">
+All seven datasets are synthetic and intended for portfolio demonstration.
+They do not contain actual GXO operational records or confidential
+company information.
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>8. Data Preparation &amp; Analysis Workflow</h2>
+
+
+<div class="content">
+<ol>
+<li>Review the structure and column names of the seven CSV datasets.</li>
+<li>Check missing values, duplicate records, and inconsistent identifiers.</li>
+<li>Standardize material IDs, location IDs, dates, and status values.</li>
+<li>Clean and transform the datasets using Excel and Power Query.</li>
+<li>Use SQL to explore search activities, material records, and inventory.</li>
+<li>Connect related datasets using Material ID, Location ID, and other identifiers.</li>
+<li>Create DAX measures for search duration and operational KPIs.</li>
+<li>Build Power BI visuals to identify search patterns and performance gaps.</li>
+<li>Interpret results and develop operational recommendations.</li>
+</ol>
+</div>
+
+
+<h3>Planned Data Relationships</h3>
+<div class="content">
+<ul>
+<li>Material ID connects material master information to inventory and search activity.</li>
+<li>Location ID connects material and inventory information to storage locations.</li>
+<li>Team ID connects relevant activities to synthetic operational teams.</li>
+<li>Request ID identifies individual material requests.</li>
+<li>Movement ID identifies individual material movement transactions.</li>
+</ul>
+</div>
+
+
+<div class="notice warning">
+Relationships and cardinality must be validated against the actual
+CSV column structures before the final Power BI model is published.
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>9. Key Performance Indicators (KPIs)</h2>
+
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Calculation</th>
+<th>Business Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Total Search Time</td>
+<td>Sum of all search durations.</td>
+<td>Measures total recorded search time.</td>
+</tr>
+<tr>
+<td>Average Search Time</td>
+<td>Total Search Minutes ÷ Search Events.</td>
+<td>Measures average search duration.</td>
+</tr>
+<tr>
+<td>Material Found Rate</td>
+<td>Found Events ÷ Total Search Events × 100.</td>
+<td>Measures successful search outcomes.</td>
+</tr>
+<tr>
+<td>Material Not Found Rate</td>
+<td>Not Found Events ÷ Total Search Events × 100.</td>
+<td>Measures unsuccessful search outcomes.</td>
+</tr>
+<tr>
+<td>Request Completion Rate</td>
+<td>Completed Requests ÷ Total Requests × 100.</td>
+<td>Measures request completion.</td>
+</tr>
+<tr>
+<td>Movement Completion Rate</td>
+<td>Completed Movements ÷ Total Movements × 100.</td>
+<td>Measures movement completion.</td>
+</tr>
+<tr>
+<td>Inventory Availability</td>
+<td>In-stock Snapshot Rows ÷ Total Snapshot Rows × 100.</td>
+<td>Measures row-based inventory availability.</td>
+</tr>
+<tr>
+<td>Potential Time Savings</td>
+<td>Baseline Search Time − Target Search Time.</td>
+<td>Estimates an improvement opportunity.</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+
+<h3>Example DAX Measures</h3>
+
+
+<div class="formula">Total Search Minutes =
+SUM(Material_Search_Activities[Search Duration])</div>
+
+
+<div class="formula">Average Search Time =
+DIVIDE(
+    [Total Search Minutes],
+    COUNTROWS(Material_Search_Activities)
+)</div>
+
+
+<div class="formula">Material Found Rate =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Material_Search_Activities),
+        Material_Search_Activities[Material Found Status] = "Found"
+    ),
+    COUNTROWS(Material_Search_Activities)
+)</div>
+
+
+<div class="formula">Material Not Found Rate =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Material_Search_Activities),
+        Material_Search_Activities[Material Found Status] = "Not Found"
+    ),
+    COUNTROWS(Material_Search_Activities)
+)</div>
+
+
+<div class="formula">Request Completion Rate =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Material_Requests),
+        Material_Requests[Request Status] = "Completed"
+    ),
+    COUNTROWS(Material_Requests)
+)</div>
+
+
+<div class="formula">Movement Completion Rate =
+DIVIDE(
+    CALCULATE(
+        COUNTROWS(Material_Movements),
+        Material_Movements[Movement Status] = "Completed"
+    ),
+    COUNTROWS(Material_Movements)
+)</div>
+
+
+<div class="notice warning">
+These are example DAX patterns. The table names, column names,
+and status values must match the actual datasets before use.
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>10. Synthetic Dataset Results</h2>
+
+
+<p class="section-intro">
+The following figures are from the previously discussed synthetic
+analytical model. They are illustrative results, not actual company
+performance figures.
+</p>
+
+
+<div class="cards">
+<div class="card">
+<div class="metric">100</div>
+<h3>Search Events</h3>
+<p>Total synthetic material search activities.</p>
+</div>
+
+
+<div class="card">
+<div class="metric">3,300 min</div>
+<h3>Total Search Time</h3>
+<p>Equivalent to 55 hours in the synthetic model.</p>
+</div>
+
+
+<div class="card">
+<div class="metric">33 min</div>
+<h3>Average Search Time</h3>
+<p>Average duration per search event.</p>
+</div>
+
+
+<div class="card">
+<div class="metric">89</div>
+<h3>Materials Found</h3>
+<p>Search events with successful material identification.</p>
+</div>
+
+
+<div class="card">
+<div class="metric">11</div>
+<h3>Materials Not Found</h3>
+<p>Search events without successful identification.</p>
+</div>
+</div>
+
+
+<div class="table-wrap">
+<table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Synthetic Result</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Total material requests</td><td>2,500</td></tr>
+<tr><td>Completed requests</td><td>2,076</td></tr>
+<tr><td>Requests in progress</td><td>302</td></tr>
+<tr><td>Cancelled requests</td><td>122</td></tr>
+<tr><td>Request completion rate</td><td>83.04%</td></tr>
+<tr><td>Total material movements</td><td>2,000</td></tr>
+<tr><td>Completed movements</td><td>1,622</td></tr>
+<tr><td>Movements in transit</td><td>170</td></tr>
+<tr><td>Delayed movements</td><td>169</td></tr>
+<tr><td>Cancelled movements</td><td>39</td></tr>
+<tr><td>Movement completion rate</td><td>81.1%</td></tr>
+</tbody>
+</table>
+</div>
+
+
+<div class="notice warning">
+These figures describe the synthetic model only. They are not verified
+operational results and must not be presented as actual company KPIs.
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>11. Lost Time Analysis</h2>
+
+
+<div class="content">
+<p>
+The synthetic search dataset contains 100 search events and
+3,300 recorded search minutes. This equals 55 hours of modeled
+search activity.
+</p>
+
+
+<p>
+The average search duration in the model is 33 minutes per event.
+The model also includes 89 successful searches and 11 unsuccessful
+searches.
+</p>
+
+
+<p>
+A modeled improvement opportunity of 1,800 minutes, equivalent
+to 30 hours, was previously considered. This is a potential
+time-saving scenario, not an achieved result.
+</p>
+</div>
+
+
+<div class="cards">
+<div class="card">
+<div class="metric">55 hrs</div>
+<div class="metric-label">Synthetic baseline search time</div>
+</div>
+
+
+<div class="card">
+<div class="metric">30 hrs</div>
+<div class="metric-label">Modeled potential time-saving opportunity</div>
+</div>
+</div>
+
+
+<div class="notice">
+Actual savings can only be established after implementing changes
+and comparing measured search time before and after implementation.
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>12. SAP, ERP &amp; WMS Business Context</h2>
+
+
+<div class="cards">
+<div class="card">
+<h3>SAP ERP</h3>
+<p>
+SAP ERP concepts are relevant to material master information,
+inventory records, and enterprise resource coordination.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Enterprise Resource Planning (ERP)</h3>
+<p>
+ERP systems support coordination of business information and
+processes across different operational functions.
+</p>
+</div>
+
+
+<div class="card">
+<h3>Warehouse Management System (WMS)</h3>
+<p>
+WMS concepts support receiving, putaway, storage location
+management, inventory visibility, and material movement tracking.
+</p>
+</div>
+</div>
+
+
+<div class="notice warning">
+SAP, ERP, and WMS are discussed as relevant business systems and
+process concepts in this portfolio project. This demonstration does
+not claim a live system integration or direct SAP/WMS implementation.
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>13. Power BI Dashboard Design</h2>
+
+
+<p class="section-intro">
+The planned dashboard is intended to provide operational visibility
+into material search activities, search duration, and material
+availability.
+</p>
+
+
+<div class="cards">
+<div class="card">
+<h3>Search KPI Cards</h3>
+<p>Total searches, average search time, total search minutes, and found rate.</p>
+</div>
+
+
+<div class="card">
+<h3>Search Duration Trend</h3>
+<p>Search duration over time to identify recurring patterns.</p>
+</div>
+
+
+<div class="card">
+<h3>Search by Category</h3>
+<p>Compare search duration across material categories.</p>
+</div>
+
+
+<div class="card">
+<h3>Longest Search Activities</h3>
+<p>Identify materials associated with the longest recorded searches.</p>
+</div>
+
+
+<div class="card">
+<h3>Inventory Status</h3>
+<p>Review in-stock, low-stock, and out-of-stock snapshot records.</p>
+</div>
+
+
+<div class="card">
+<h3>Movement and Requests</h3>
+<p>Review completed, delayed, in-transit, and cancelled records.</p>
+</div>
+</div>
+
+
+<div class="dashboard-placeholder">
+<h3>Power BI Dashboard Preview</h3>
+<p>
+Dashboard screenshots can be added here after the Power BI
+report is completed and published.
+</p>
+</div>
+
+
+<div class="notice">
+Suggested slicers: Date, Material Category, Location, and Team,
+where those fields are available in the relevant datasets.
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>14. Recommendations</h2>
+
+
+<div class="content">
+<ol>
+<li>Improve storage location accuracy and keep location records updated.</li>
+<li>Standardize material IDs, descriptions, and identification labels.</li>
+<li>Improve receiving and putaway tracking so materials reach assigned locations.</li>
+<li>Organize storage areas and establish consistent placement practices.</li>
+<li>Improve material movement and location visibility.</li>
+<li>Monitor repeated searches and unusually long search activities.</li>
+<li>Improve inventory visibility for employees and operational teams.</li>
+<li>Strengthen coordination between receiving, inventory, and operations teams.</li>
+<li>Review search and material availability KPIs regularly.</li>
+<li>Evaluate a separate 15-minute travel allowance when planning tasks.</li>
+<li>Compare before-and-after performance after improvements are implemented.</li>
+</ol>
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>15. Expected Business Benefits</h2>
+
+
+<div class="cards">
+<div class="card">
+<h3>Reduced Search Delays</h3>
+<p>Better material identification and location information may reduce unnecessary searching.</p>
+</div>
+
+
+<div class="card">
+<h3>Improved Visibility</h3>
+<p>Clearer inventory and movement information can support operational decisions.</p>
+</div>
+
+
+<div class="card">
+<h3>Better Productivity</h3>
+<p>Less time spent searching may allow employees to focus on assigned tasks.</p>
+</div>
+
+
+<div class="card">
+<h3>Improved Planning</h3>
+<p>Reliable material information can support task and resource planning.</p>
+</div>
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>16. Limitations</h2>
+
+
+<div class="content">
+<ul>
+<li>The analytical datasets are synthetic and are not actual company records.</li>
+<li>Preliminary operational observations require further validation.</li>
+<li>The 55-hour monthly estimate has not been recalculated using the 60-workday observation period.</li>
+<li>Potential root causes require confirmation through operational investigation.</li>
+<li>Modeled time savings are opportunities, not measured improvements.</li>
+<li>Data relationships and DAX expressions must be checked against final dataset structures.</li>
+<li>No live SAP, ERP, or WMS integration is included in this demonstration.</li>
+<li>Actual business benefits require implementation and before-and-after measurement.</li>
+</ul>
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>17. Technologies &amp; Skills</h2>
+
+
+<div class="cards">
+<div class="card">
+<h3>Microsoft Excel</h3>
+<p>Data review, cleaning, validation, and preliminary analysis.</p>
+</div>
+
+
+<div class="card">
+<h3>Power Query</h3>
+<p>Data transformation and preparation.</p>
+</div>
+
+
+<div class="card">
+<h3>SQL</h3>
+<p>Data exploration, filtering, and analytical queries.</p>
+</div>
+
+
+<div class="card">
+<h3>Power BI</h3>
+<p>Data modeling, DAX measures, KPIs, and dashboard reporting.</p>
+</div>
+
+
+<div class="card">
+<h3>Supply Chain Analytics</h3>
+<p>Material availability, inventory visibility, and operational performance analysis.</p>
+</div>
+
+
+<div class="card">
+<h3>Process Improvement</h3>
+<p>Identifying workflow gaps and developing data-driven recommendations.</p>
+</div>
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>18. Professional Relevance</h2>
+
+
+<div class="content">
+<p>
+This project demonstrates how operational experience in material
+handling and data center logistics can be combined with data
+analytics to investigate workflow inefficiencies.
+</p>
+
+
+<p>
+It connects material search observations with structured data,
+performance indicators, inventory concepts, and reporting methods.
+</p>
+
+
+<p>
+The project is relevant to roles such as Material Planning Analyst,
+Logistics Analyst, Supply Chain Analyst, Operations Analyst,
+Production Planner, and Data Center Operations Analyst.
+</p>
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>19. Conclusion</h2>
+
+
+<div class="content">
+<p>
+Material search delays can affect productivity when employees
+cannot quickly identify materials or determine their storage locations.
+</p>
+
+
+<p>
+This project provides a structured analytical framework for
+examining search duration, material availability, movement records,
+and potential operational improvement opportunities.
+</p>
+
+
+<p>
+By combining operational process knowledge with Excel, SQL,
+Power Query, and Power BI, the project demonstrates how data
+analysis can support better material visibility and more efficient
+logistics operations.
+</p>
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+<h2>20. Data Transparency</h2>
+
+
+<div class="notice">
+<strong>Portfolio demonstration:</strong>
+All datasets used in this analytical demonstration are synthetic.
+No confidential GXO information, employee records, or actual
+company operational data are included.
+</div>
+
+
+<p class="section-intro" style="margin-top:20px;">
+Project developed by Mugtaba Awad as a portfolio demonstration
+of operational analytics, material search analysis, and
+data-driven process improvement.
+</p>
+</div>
+</section>
+
+
+</main>
+
+
+<footer>
+<div class="container">
+<p>© 2026 Mugtaba Awad | Material Searching &amp; Lost Time Optimization</p>
+<p>Data Center Logistics | Operations Analytics | Supply Chain</p>
+</div>
+</footer>
+
+
+</body>
+</html>

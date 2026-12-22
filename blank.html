@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Mugtaba Awad</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+
+        body {
+            background: #071321;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+
+        .contact-page {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 35px 18px;
+        }
+
+
+        .contact-card {
+            width: 100%;
+            max-width: 650px;
+            padding: 40px;
+            border: 1px solid #16cfff;
+            border-radius: 25px;
+            background: linear-gradient(145deg, #102b48, #091827);
+            box-shadow: 0 0 35px rgba(0, 195, 255, 0.15);
+        }
+
+
+        .contact-label {
+            color: #28d9ff;
+            letter-spacing: 2px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+
+        .contact-card h1 {
+            font-size: 38px;
+            margin: 15px 0;
+        }
+
+
+        .contact-intro {
+            color: #b8cbdc;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 17px;
+            margin: 13px 0;
+            border: 1px solid rgba(38, 205, 255, 0.3);
+            border-radius: 13px;
+            background: rgba(255,255,255,0.04);
+            text-decoration: none;
+            color: white;
+            transition: 0.25s;
+            overflow-wrap: anywhere;
+        }
+
+
+        .contact-item:hover {
+            background: rgba(0, 190, 255, 0.15);
+            border-color: #24d5ff;
+            transform: translateY(-3px);
+        }
+
+
+        .contact-icon {
+            font-size: 25px;
+            width: 35px;
+            text-align: center;
+        }
+
+
+        .contact-info small {
+            display: block;
+            color: #70dfff;
+            margin-bottom: 5px;
+        }
+
+
+        .back-home {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 25px;
+            border-radius: 30px;
+            background: #08bfe9;
+            color: #061321;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+
+        @media (max-width: 600px) {
+            .contact-card {
+                padding: 25px 18px;
+            }
+
+
+            .contact-card h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+
+
+<main class="contact-page" id="pageContent">
+
+
+    <section class="contact-card">
+        <div class="contact-label">GET IN TOUCH</div>
+
+
+        <h1>Let's Connect.</h1>
+
+
+        <p class="contact-intro">
+            Have a professional opportunity, a project, or a question?
+            I'd love to hear from you.
+        </p>
+
+
+        <a class="contact-item" href="mailto:mugtaba.nc@gmail.com">
+            <span class="contact-icon">✉️</span>
+            <span class="contact-info">
+                <small>Email</small>
+                mugtaba.nc@gmail.com
+            </span>
+        </a>
+
+
+        <a class="contact-item" href="tel:+19192980464">
+            <span class="contact-icon">📞</span>
+            <span class="contact-info">
+                <small>Phone</small>
+                +1 919-298-0464
+            </span>
+        </a>
+
+
+        <a class="contact-item"
+           href="https://github.com/mugtaba918"
+           target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon">💻</span>
+            <span class="contact-info">
+                <small>GitHub</small>
+                github.com/mugtaba918
+            </span>
+        </a>
+
+
+        <a class="contact-item"
+           href="https://linkedin.com/in/mugtaba-awad-412293368"
+           target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon">🔗</span>
+            <span class="contact-info">
+                <small>LinkedIn</small>
+                linkedin.com/in/mugtaba-awad-412293368
+            </span>
+        </a>
+
+
+        <a href="index.html" class="back-home">
+            ← Back to Home
+        </a>
+    </section>
+
+
+</main>
+
+
+<script>
+    const params = new URLSearchParams(window.location.search);
+    const allowed = ["Contact", "Projects", "Resume", "Dashboard"];
+    const requested = params.get("section");
+    const section = allowed.includes(requested) ? requested : "Contact";
+    const page = document.getElementById("pageContent");
+
+
+    if (section === "Projects") {
+        page.innerHTML = `
+            <section class="contact-card">
+                <h1>Projects</h1>
+
+
+                <a class="contact-item" href="projects/material-flow-analytics/index.html">
+                    <span class="contact-info">
+                        <small>Project 01</small>
+                        Material Searching &amp; Lost Time Optimization →
+                    </span>
+                </a>
+
+
+                <div class="contact-item">
+                    <span class="contact-info">
+                        <small>Project 02</small>
+                        Coming Soon
+                    </span>
+                </div>
+
+
+                <a href="index.html" class="back-home">← Back to Home</a>
+            </section>
+        `;
+    } else if (section !== "Contact") {
+        page.innerHTML = `
+            <section class="contact-card">
+                <h1>${section}</h1>
+                <a href="index.html" class="back-home">← Back to Home</a>
+            </section>
+        `;
+    }
+
+
+    document.title = section + " | Mugtaba Awad";
+</script>
+
+
+</body>
+</html>
