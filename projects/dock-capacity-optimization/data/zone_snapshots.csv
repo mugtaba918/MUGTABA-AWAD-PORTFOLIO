@@ -1,0 +1,721 @@
+Study_Day,Date,Building_ID,Phase,Zone,Capacity_Units,Occupied_Units
+1,2026-01-01,B01,Assessment,Receiving,40,29
+1,2026-01-01,B01,Assessment,Putaway,92,90
+1,2026-01-01,B01,Assessment,Priority,31,16
+1,2026-01-01,B01,Assessment,Exception,17,10
+2,2026-01-02,B01,Assessment,Receiving,40,29
+2,2026-01-02,B01,Assessment,Putaway,92,88
+2,2026-01-02,B01,Assessment,Priority,31,16
+2,2026-01-02,B01,Assessment,Exception,17,10
+3,2026-01-03,B01,Assessment,Receiving,40,28
+3,2026-01-03,B01,Assessment,Putaway,92,85
+3,2026-01-03,B01,Assessment,Priority,31,15
+3,2026-01-03,B01,Assessment,Exception,17,10
+4,2026-01-04,B01,Assessment,Receiving,40,29
+4,2026-01-04,B01,Assessment,Putaway,92,90
+4,2026-01-04,B01,Assessment,Priority,31,16
+4,2026-01-04,B01,Assessment,Exception,17,11
+5,2026-01-05,B01,Assessment,Receiving,40,30
+5,2026-01-05,B01,Assessment,Putaway,92,91
+5,2026-01-05,B01,Assessment,Priority,31,17
+5,2026-01-05,B01,Assessment,Exception,17,11
+6,2026-01-06,B01,Preparation,Receiving,40,28
+6,2026-01-06,B01,Preparation,Putaway,92,87
+6,2026-01-06,B01,Preparation,Priority,31,16
+6,2026-01-06,B01,Preparation,Exception,17,10
+7,2026-01-07,B01,Preparation,Receiving,40,29
+7,2026-01-07,B01,Preparation,Putaway,92,91
+7,2026-01-07,B01,Preparation,Priority,31,17
+7,2026-01-07,B01,Preparation,Exception,17,11
+8,2026-01-08,B01,Preparation,Receiving,40,25
+8,2026-01-08,B01,Preparation,Putaway,92,88
+8,2026-01-08,B01,Preparation,Priority,31,16
+8,2026-01-08,B01,Preparation,Exception,17,10
+9,2026-01-09,B01,Preparation,Receiving,40,25
+9,2026-01-09,B01,Preparation,Putaway,92,91
+9,2026-01-09,B01,Preparation,Priority,31,17
+9,2026-01-09,B01,Preparation,Exception,17,11
+10,2026-01-10,B01,Preparation,Receiving,40,28
+10,2026-01-10,B01,Preparation,Putaway,92,88
+10,2026-01-10,B01,Preparation,Priority,31,16
+10,2026-01-10,B01,Preparation,Exception,17,10
+11,2026-01-11,B01,Pilot execution,Receiving,40,30
+11,2026-01-11,B01,Pilot execution,Putaway,92,87
+11,2026-01-11,B01,Pilot execution,Priority,31,16
+11,2026-01-11,B01,Pilot execution,Exception,17,10
+12,2026-01-12,B01,Pilot execution,Receiving,40,27
+12,2026-01-12,B01,Pilot execution,Putaway,92,76
+12,2026-01-12,B01,Pilot execution,Priority,31,14
+12,2026-01-12,B01,Pilot execution,Exception,17,9
+13,2026-01-13,B01,Pilot execution,Receiving,40,24
+13,2026-01-13,B01,Pilot execution,Putaway,92,78
+13,2026-01-13,B01,Pilot execution,Priority,31,14
+13,2026-01-13,B01,Pilot execution,Exception,17,9
+14,2026-01-14,B01,Pilot execution,Receiving,40,28
+14,2026-01-14,B01,Pilot execution,Putaway,92,77
+14,2026-01-14,B01,Pilot execution,Priority,31,14
+14,2026-01-14,B01,Pilot execution,Exception,17,9
+15,2026-01-15,B01,Pilot execution,Receiving,40,26
+15,2026-01-15,B01,Pilot execution,Putaway,92,73
+15,2026-01-15,B01,Pilot execution,Priority,31,13
+15,2026-01-15,B01,Pilot execution,Exception,17,8
+16,2026-01-16,B01,Pilot execution,Receiving,40,26
+16,2026-01-16,B01,Pilot execution,Putaway,92,64
+16,2026-01-16,B01,Pilot execution,Priority,31,11
+16,2026-01-16,B01,Pilot execution,Exception,17,7
+17,2026-01-17,B01,Pilot execution,Receiving,40,26
+17,2026-01-17,B01,Pilot execution,Putaway,92,56
+17,2026-01-17,B01,Pilot execution,Priority,31,10
+17,2026-01-17,B01,Pilot execution,Exception,17,7
+18,2026-01-18,B01,Pilot execution,Receiving,40,21
+18,2026-01-18,B01,Pilot execution,Putaway,92,55
+18,2026-01-18,B01,Pilot execution,Priority,31,10
+18,2026-01-18,B01,Pilot execution,Exception,17,6
+19,2026-01-19,B01,Pilot execution,Receiving,40,26
+19,2026-01-19,B01,Pilot execution,Putaway,92,57
+19,2026-01-19,B01,Pilot execution,Priority,31,10
+19,2026-01-19,B01,Pilot execution,Exception,17,7
+20,2026-01-20,B01,Pilot execution,Receiving,40,26
+20,2026-01-20,B01,Pilot execution,Putaway,92,50
+20,2026-01-20,B01,Pilot execution,Priority,31,9
+20,2026-01-20,B01,Pilot execution,Exception,17,6
+21,2026-01-21,B01,Validation,Receiving,40,22
+21,2026-01-21,B01,Validation,Putaway,92,51
+21,2026-01-21,B01,Validation,Priority,31,9
+21,2026-01-21,B01,Validation,Exception,17,6
+22,2026-01-22,B01,Validation,Receiving,40,24
+22,2026-01-22,B01,Validation,Putaway,92,47
+22,2026-01-22,B01,Validation,Priority,31,8
+22,2026-01-22,B01,Validation,Exception,17,5
+23,2026-01-23,B01,Validation,Receiving,40,25
+23,2026-01-23,B01,Validation,Putaway,92,51
+23,2026-01-23,B01,Validation,Priority,31,9
+23,2026-01-23,B01,Validation,Exception,17,6
+24,2026-01-24,B01,Validation,Receiving,40,22
+24,2026-01-24,B01,Validation,Putaway,92,41
+24,2026-01-24,B01,Validation,Priority,31,8
+24,2026-01-24,B01,Validation,Exception,17,5
+25,2026-01-25,B01,Validation,Receiving,40,20
+25,2026-01-25,B01,Validation,Putaway,92,42
+25,2026-01-25,B01,Validation,Priority,31,8
+25,2026-01-25,B01,Validation,Exception,17,5
+26,2026-01-26,B01,Validation,Receiving,40,24
+26,2026-01-26,B01,Validation,Putaway,92,49
+26,2026-01-26,B01,Validation,Priority,31,9
+26,2026-01-26,B01,Validation,Exception,17,6
+27,2026-01-27,B01,Validation,Receiving,40,22
+27,2026-01-27,B01,Validation,Putaway,92,48
+27,2026-01-27,B01,Validation,Priority,31,9
+27,2026-01-27,B01,Validation,Exception,17,6
+28,2026-01-28,B01,Validation,Receiving,40,25
+28,2026-01-28,B01,Validation,Putaway,92,41
+28,2026-01-28,B01,Validation,Priority,31,7
+28,2026-01-28,B01,Validation,Exception,17,5
+29,2026-01-29,B01,Validation,Receiving,40,25
+29,2026-01-29,B01,Validation,Putaway,92,50
+29,2026-01-29,B01,Validation,Priority,31,9
+29,2026-01-29,B01,Validation,Exception,17,6
+30,2026-01-30,B01,Validation,Receiving,40,21
+30,2026-01-30,B01,Validation,Putaway,92,45
+30,2026-01-30,B01,Validation,Priority,31,8
+30,2026-01-30,B01,Validation,Exception,17,5
+1,2026-01-01,B02,Assessment,Receiving,35,21
+1,2026-01-01,B02,Assessment,Putaway,82,75
+1,2026-01-01,B02,Assessment,Priority,27,14
+1,2026-01-01,B02,Assessment,Exception,16,9
+2,2026-01-02,B02,Assessment,Receiving,35,23
+2,2026-01-02,B02,Assessment,Putaway,82,73
+2,2026-01-02,B02,Assessment,Priority,27,13
+2,2026-01-02,B02,Assessment,Exception,16,9
+3,2026-01-03,B02,Assessment,Receiving,35,27
+3,2026-01-03,B02,Assessment,Putaway,82,81
+3,2026-01-03,B02,Assessment,Priority,27,15
+3,2026-01-03,B02,Assessment,Exception,16,10
+4,2026-01-04,B02,Assessment,Receiving,35,27
+4,2026-01-04,B02,Assessment,Putaway,82,73
+4,2026-01-04,B02,Assessment,Priority,27,13
+4,2026-01-04,B02,Assessment,Exception,16,9
+5,2026-01-05,B02,Assessment,Receiving,35,23
+5,2026-01-05,B02,Assessment,Putaway,82,80
+5,2026-01-05,B02,Assessment,Priority,27,14
+5,2026-01-05,B02,Assessment,Exception,16,9
+6,2026-01-06,B02,Preparation,Receiving,35,23
+6,2026-01-06,B02,Preparation,Putaway,82,74
+6,2026-01-06,B02,Preparation,Priority,27,14
+6,2026-01-06,B02,Preparation,Exception,16,9
+7,2026-01-07,B02,Preparation,Receiving,35,21
+7,2026-01-07,B02,Preparation,Putaway,82,79
+7,2026-01-07,B02,Preparation,Priority,27,14
+7,2026-01-07,B02,Preparation,Exception,16,9
+8,2026-01-08,B02,Preparation,Receiving,35,22
+8,2026-01-08,B02,Preparation,Putaway,82,74
+8,2026-01-08,B02,Preparation,Priority,27,14
+8,2026-01-08,B02,Preparation,Exception,16,9
+9,2026-01-09,B02,Preparation,Receiving,35,24
+9,2026-01-09,B02,Preparation,Putaway,82,81
+9,2026-01-09,B02,Preparation,Priority,27,15
+9,2026-01-09,B02,Preparation,Exception,16,9
+10,2026-01-10,B02,Preparation,Receiving,35,24
+10,2026-01-10,B02,Preparation,Putaway,82,82
+10,2026-01-10,B02,Preparation,Priority,27,15
+10,2026-01-10,B02,Preparation,Exception,16,10
+11,2026-01-11,B02,Pilot execution,Receiving,35,24
+11,2026-01-11,B02,Pilot execution,Putaway,82,77
+11,2026-01-11,B02,Pilot execution,Priority,27,14
+11,2026-01-11,B02,Pilot execution,Exception,16,9
+12,2026-01-12,B02,Pilot execution,Receiving,35,26
+12,2026-01-12,B02,Pilot execution,Putaway,82,74
+12,2026-01-12,B02,Pilot execution,Priority,27,14
+12,2026-01-12,B02,Pilot execution,Exception,16,9
+13,2026-01-13,B02,Pilot execution,Receiving,35,21
+13,2026-01-13,B02,Pilot execution,Putaway,82,76
+13,2026-01-13,B02,Pilot execution,Priority,27,14
+13,2026-01-13,B02,Pilot execution,Exception,16,9
+14,2026-01-14,B02,Pilot execution,Receiving,35,24
+14,2026-01-14,B02,Pilot execution,Putaway,82,76
+14,2026-01-14,B02,Pilot execution,Priority,27,14
+14,2026-01-14,B02,Pilot execution,Exception,16,9
+15,2026-01-15,B02,Pilot execution,Receiving,35,22
+15,2026-01-15,B02,Pilot execution,Putaway,82,81
+15,2026-01-15,B02,Pilot execution,Priority,27,15
+15,2026-01-15,B02,Pilot execution,Exception,16,9
+16,2026-01-16,B02,Pilot execution,Receiving,35,22
+16,2026-01-16,B02,Pilot execution,Putaway,82,81
+16,2026-01-16,B02,Pilot execution,Priority,27,15
+16,2026-01-16,B02,Pilot execution,Exception,16,9
+17,2026-01-17,B02,Pilot execution,Receiving,35,21
+17,2026-01-17,B02,Pilot execution,Putaway,82,82
+17,2026-01-17,B02,Pilot execution,Priority,27,15
+17,2026-01-17,B02,Pilot execution,Exception,16,10
+18,2026-01-18,B02,Pilot execution,Receiving,35,27
+18,2026-01-18,B02,Pilot execution,Putaway,82,78
+18,2026-01-18,B02,Pilot execution,Priority,27,14
+18,2026-01-18,B02,Pilot execution,Exception,16,9
+19,2026-01-19,B02,Pilot execution,Receiving,35,26
+19,2026-01-19,B02,Pilot execution,Putaway,82,75
+19,2026-01-19,B02,Pilot execution,Priority,27,14
+19,2026-01-19,B02,Pilot execution,Exception,16,9
+20,2026-01-20,B02,Pilot execution,Receiving,35,26
+20,2026-01-20,B02,Pilot execution,Putaway,82,74
+20,2026-01-20,B02,Pilot execution,Priority,27,14
+20,2026-01-20,B02,Pilot execution,Exception,16,9
+21,2026-01-21,B02,Validation,Receiving,35,27
+21,2026-01-21,B02,Validation,Putaway,82,74
+21,2026-01-21,B02,Validation,Priority,27,13
+21,2026-01-21,B02,Validation,Exception,16,9
+22,2026-01-22,B02,Validation,Receiving,35,25
+22,2026-01-22,B02,Validation,Putaway,82,80
+22,2026-01-22,B02,Validation,Priority,27,15
+22,2026-01-22,B02,Validation,Exception,16,9
+23,2026-01-23,B02,Validation,Receiving,35,25
+23,2026-01-23,B02,Validation,Putaway,82,81
+23,2026-01-23,B02,Validation,Priority,27,15
+23,2026-01-23,B02,Validation,Exception,16,10
+24,2026-01-24,B02,Validation,Receiving,35,21
+24,2026-01-24,B02,Validation,Putaway,82,74
+24,2026-01-24,B02,Validation,Priority,27,13
+24,2026-01-24,B02,Validation,Exception,16,9
+25,2026-01-25,B02,Validation,Receiving,35,23
+25,2026-01-25,B02,Validation,Putaway,82,74
+25,2026-01-25,B02,Validation,Priority,27,13
+25,2026-01-25,B02,Validation,Exception,16,9
+26,2026-01-26,B02,Validation,Receiving,35,22
+26,2026-01-26,B02,Validation,Putaway,82,83
+26,2026-01-26,B02,Validation,Priority,27,15
+26,2026-01-26,B02,Validation,Exception,16,10
+27,2026-01-27,B02,Validation,Receiving,35,24
+27,2026-01-27,B02,Validation,Putaway,82,82
+27,2026-01-27,B02,Validation,Priority,27,15
+27,2026-01-27,B02,Validation,Exception,16,10
+28,2026-01-28,B02,Validation,Receiving,35,25
+28,2026-01-28,B02,Validation,Putaway,82,74
+28,2026-01-28,B02,Validation,Priority,27,14
+28,2026-01-28,B02,Validation,Exception,16,9
+29,2026-01-29,B02,Validation,Receiving,35,23
+29,2026-01-29,B02,Validation,Putaway,82,81
+29,2026-01-29,B02,Validation,Priority,27,15
+29,2026-01-29,B02,Validation,Exception,16,10
+30,2026-01-30,B02,Validation,Receiving,35,24
+30,2026-01-30,B02,Validation,Putaway,82,74
+30,2026-01-30,B02,Validation,Priority,27,14
+30,2026-01-30,B02,Validation,Exception,16,9
+1,2026-01-01,B03,Assessment,Receiving,44,28
+1,2026-01-01,B03,Assessment,Putaway,102,98
+1,2026-01-01,B03,Assessment,Priority,34,18
+1,2026-01-01,B03,Assessment,Exception,20,12
+2,2026-01-02,B03,Assessment,Receiving,44,30
+2,2026-01-02,B03,Assessment,Putaway,102,96
+2,2026-01-02,B03,Assessment,Priority,34,17
+2,2026-01-02,B03,Assessment,Exception,20,11
+3,2026-01-03,B03,Assessment,Receiving,44,31
+3,2026-01-03,B03,Assessment,Putaway,102,94
+3,2026-01-03,B03,Assessment,Priority,34,17
+3,2026-01-03,B03,Assessment,Exception,20,11
+4,2026-01-04,B03,Assessment,Receiving,44,28
+4,2026-01-04,B03,Assessment,Putaway,102,94
+4,2026-01-04,B03,Assessment,Priority,34,17
+4,2026-01-04,B03,Assessment,Exception,20,11
+5,2026-01-05,B03,Assessment,Receiving,44,28
+5,2026-01-05,B03,Assessment,Putaway,102,101
+5,2026-01-05,B03,Assessment,Priority,34,18
+5,2026-01-05,B03,Assessment,Exception,20,12
+6,2026-01-06,B03,Preparation,Receiving,44,29
+6,2026-01-06,B03,Preparation,Putaway,102,102
+6,2026-01-06,B03,Preparation,Priority,34,18
+6,2026-01-06,B03,Preparation,Exception,20,12
+7,2026-01-07,B03,Preparation,Receiving,44,27
+7,2026-01-07,B03,Preparation,Putaway,102,98
+7,2026-01-07,B03,Preparation,Priority,34,18
+7,2026-01-07,B03,Preparation,Exception,20,12
+8,2026-01-08,B03,Preparation,Receiving,44,29
+8,2026-01-08,B03,Preparation,Putaway,102,102
+8,2026-01-08,B03,Preparation,Priority,34,18
+8,2026-01-08,B03,Preparation,Exception,20,12
+9,2026-01-09,B03,Preparation,Receiving,44,31
+9,2026-01-09,B03,Preparation,Putaway,102,92
+9,2026-01-09,B03,Preparation,Priority,34,17
+9,2026-01-09,B03,Preparation,Exception,20,11
+10,2026-01-10,B03,Preparation,Receiving,44,30
+10,2026-01-10,B03,Preparation,Putaway,102,92
+10,2026-01-10,B03,Preparation,Priority,34,17
+10,2026-01-10,B03,Preparation,Exception,20,11
+11,2026-01-11,B03,Pilot execution,Receiving,44,28
+11,2026-01-11,B03,Pilot execution,Putaway,102,97
+11,2026-01-11,B03,Pilot execution,Priority,34,18
+11,2026-01-11,B03,Pilot execution,Exception,20,11
+12,2026-01-12,B03,Pilot execution,Receiving,44,30
+12,2026-01-12,B03,Pilot execution,Putaway,102,93
+12,2026-01-12,B03,Pilot execution,Priority,34,17
+12,2026-01-12,B03,Pilot execution,Exception,20,11
+13,2026-01-13,B03,Pilot execution,Receiving,44,32
+13,2026-01-13,B03,Pilot execution,Putaway,102,93
+13,2026-01-13,B03,Pilot execution,Priority,34,17
+13,2026-01-13,B03,Pilot execution,Exception,20,11
+14,2026-01-14,B03,Pilot execution,Receiving,44,32
+14,2026-01-14,B03,Pilot execution,Putaway,102,97
+14,2026-01-14,B03,Pilot execution,Priority,34,18
+14,2026-01-14,B03,Pilot execution,Exception,20,11
+15,2026-01-15,B03,Pilot execution,Receiving,44,27
+15,2026-01-15,B03,Pilot execution,Putaway,102,98
+15,2026-01-15,B03,Pilot execution,Priority,34,18
+15,2026-01-15,B03,Pilot execution,Exception,20,12
+16,2026-01-16,B03,Pilot execution,Receiving,44,27
+16,2026-01-16,B03,Pilot execution,Putaway,102,100
+16,2026-01-16,B03,Pilot execution,Priority,34,18
+16,2026-01-16,B03,Pilot execution,Exception,20,12
+17,2026-01-17,B03,Pilot execution,Receiving,44,29
+17,2026-01-17,B03,Pilot execution,Putaway,102,100
+17,2026-01-17,B03,Pilot execution,Priority,34,18
+17,2026-01-17,B03,Pilot execution,Exception,20,12
+18,2026-01-18,B03,Pilot execution,Receiving,44,29
+18,2026-01-18,B03,Pilot execution,Putaway,102,102
+18,2026-01-18,B03,Pilot execution,Priority,34,19
+18,2026-01-18,B03,Pilot execution,Exception,20,12
+19,2026-01-19,B03,Pilot execution,Receiving,44,33
+19,2026-01-19,B03,Pilot execution,Putaway,102,101
+19,2026-01-19,B03,Pilot execution,Priority,34,18
+19,2026-01-19,B03,Pilot execution,Exception,20,12
+20,2026-01-20,B03,Pilot execution,Receiving,44,29
+20,2026-01-20,B03,Pilot execution,Putaway,102,102
+20,2026-01-20,B03,Pilot execution,Priority,34,18
+20,2026-01-20,B03,Pilot execution,Exception,20,12
+21,2026-01-21,B03,Validation,Receiving,44,27
+21,2026-01-21,B03,Validation,Putaway,102,97
+21,2026-01-21,B03,Validation,Priority,34,18
+21,2026-01-21,B03,Validation,Exception,20,11
+22,2026-01-22,B03,Validation,Receiving,44,32
+22,2026-01-22,B03,Validation,Putaway,102,96
+22,2026-01-22,B03,Validation,Priority,34,17
+22,2026-01-22,B03,Validation,Exception,20,11
+23,2026-01-23,B03,Validation,Receiving,44,29
+23,2026-01-23,B03,Validation,Putaway,102,93
+23,2026-01-23,B03,Validation,Priority,34,17
+23,2026-01-23,B03,Validation,Exception,20,11
+24,2026-01-24,B03,Validation,Receiving,44,33
+24,2026-01-24,B03,Validation,Putaway,102,98
+24,2026-01-24,B03,Validation,Priority,34,18
+24,2026-01-24,B03,Validation,Exception,20,12
+25,2026-01-25,B03,Validation,Receiving,44,31
+25,2026-01-25,B03,Validation,Putaway,102,91
+25,2026-01-25,B03,Validation,Priority,34,17
+25,2026-01-25,B03,Validation,Exception,20,11
+26,2026-01-26,B03,Validation,Receiving,44,30
+26,2026-01-26,B03,Validation,Putaway,102,102
+26,2026-01-26,B03,Validation,Priority,34,19
+26,2026-01-26,B03,Validation,Exception,20,12
+27,2026-01-27,B03,Validation,Receiving,44,29
+27,2026-01-27,B03,Validation,Putaway,102,95
+27,2026-01-27,B03,Validation,Priority,34,17
+27,2026-01-27,B03,Validation,Exception,20,11
+28,2026-01-28,B03,Validation,Receiving,44,32
+28,2026-01-28,B03,Validation,Putaway,102,98
+28,2026-01-28,B03,Validation,Priority,34,18
+28,2026-01-28,B03,Validation,Exception,20,11
+29,2026-01-29,B03,Validation,Receiving,44,28
+29,2026-01-29,B03,Validation,Putaway,102,91
+29,2026-01-29,B03,Validation,Priority,34,17
+29,2026-01-29,B03,Validation,Exception,20,11
+30,2026-01-30,B03,Validation,Receiving,44,29
+30,2026-01-30,B03,Validation,Putaway,102,96
+30,2026-01-30,B03,Validation,Priority,34,17
+30,2026-01-30,B03,Validation,Exception,20,11
+1,2026-01-01,B04,Assessment,Receiving,37,23
+1,2026-01-01,B04,Assessment,Putaway,87,78
+1,2026-01-01,B04,Assessment,Priority,29,14
+1,2026-01-01,B04,Assessment,Exception,17,9
+2,2026-01-02,B04,Assessment,Receiving,37,29
+2,2026-01-02,B04,Assessment,Putaway,87,81
+2,2026-01-02,B04,Assessment,Priority,29,15
+2,2026-01-02,B04,Assessment,Exception,17,9
+3,2026-01-03,B04,Assessment,Receiving,37,25
+3,2026-01-03,B04,Assessment,Putaway,87,79
+3,2026-01-03,B04,Assessment,Priority,29,14
+3,2026-01-03,B04,Assessment,Exception,17,9
+4,2026-01-04,B04,Assessment,Receiving,37,25
+4,2026-01-04,B04,Assessment,Putaway,87,83
+4,2026-01-04,B04,Assessment,Priority,29,15
+4,2026-01-04,B04,Assessment,Exception,17,10
+5,2026-01-05,B04,Assessment,Receiving,37,28
+5,2026-01-05,B04,Assessment,Putaway,87,87
+5,2026-01-05,B04,Assessment,Priority,29,16
+5,2026-01-05,B04,Assessment,Exception,17,10
+6,2026-01-06,B04,Preparation,Receiving,37,26
+6,2026-01-06,B04,Preparation,Putaway,87,81
+6,2026-01-06,B04,Preparation,Priority,29,15
+6,2026-01-06,B04,Preparation,Exception,17,9
+7,2026-01-07,B04,Preparation,Receiving,37,29
+7,2026-01-07,B04,Preparation,Putaway,87,82
+7,2026-01-07,B04,Preparation,Priority,29,15
+7,2026-01-07,B04,Preparation,Exception,17,10
+8,2026-01-08,B04,Preparation,Receiving,37,27
+8,2026-01-08,B04,Preparation,Putaway,87,85
+8,2026-01-08,B04,Preparation,Priority,29,16
+8,2026-01-08,B04,Preparation,Exception,17,10
+9,2026-01-09,B04,Preparation,Receiving,37,25
+9,2026-01-09,B04,Preparation,Putaway,87,80
+9,2026-01-09,B04,Preparation,Priority,29,14
+9,2026-01-09,B04,Preparation,Exception,17,9
+10,2026-01-10,B04,Preparation,Receiving,37,29
+10,2026-01-10,B04,Preparation,Putaway,87,84
+10,2026-01-10,B04,Preparation,Priority,29,15
+10,2026-01-10,B04,Preparation,Exception,17,10
+11,2026-01-11,B04,Pilot execution,Receiving,37,24
+11,2026-01-11,B04,Pilot execution,Putaway,87,86
+11,2026-01-11,B04,Pilot execution,Priority,29,16
+11,2026-01-11,B04,Pilot execution,Exception,17,10
+12,2026-01-12,B04,Pilot execution,Receiving,37,23
+12,2026-01-12,B04,Pilot execution,Putaway,87,82
+12,2026-01-12,B04,Pilot execution,Priority,29,15
+12,2026-01-12,B04,Pilot execution,Exception,17,10
+13,2026-01-13,B04,Pilot execution,Receiving,37,29
+13,2026-01-13,B04,Pilot execution,Putaway,87,88
+13,2026-01-13,B04,Pilot execution,Priority,29,16
+13,2026-01-13,B04,Pilot execution,Exception,17,10
+14,2026-01-14,B04,Pilot execution,Receiving,37,27
+14,2026-01-14,B04,Pilot execution,Putaway,87,88
+14,2026-01-14,B04,Pilot execution,Priority,29,16
+14,2026-01-14,B04,Pilot execution,Exception,17,10
+15,2026-01-15,B04,Pilot execution,Receiving,37,27
+15,2026-01-15,B04,Pilot execution,Putaway,87,85
+15,2026-01-15,B04,Pilot execution,Priority,29,16
+15,2026-01-15,B04,Pilot execution,Exception,17,10
+16,2026-01-16,B04,Pilot execution,Receiving,37,27
+16,2026-01-16,B04,Pilot execution,Putaway,87,85
+16,2026-01-16,B04,Pilot execution,Priority,29,15
+16,2026-01-16,B04,Pilot execution,Exception,17,10
+17,2026-01-17,B04,Pilot execution,Receiving,37,25
+17,2026-01-17,B04,Pilot execution,Putaway,87,86
+17,2026-01-17,B04,Pilot execution,Priority,29,16
+17,2026-01-17,B04,Pilot execution,Exception,17,10
+18,2026-01-18,B04,Pilot execution,Receiving,37,28
+18,2026-01-18,B04,Pilot execution,Putaway,87,77
+18,2026-01-18,B04,Pilot execution,Priority,29,14
+18,2026-01-18,B04,Pilot execution,Exception,17,9
+19,2026-01-19,B04,Pilot execution,Receiving,37,25
+19,2026-01-19,B04,Pilot execution,Putaway,87,81
+19,2026-01-19,B04,Pilot execution,Priority,29,15
+19,2026-01-19,B04,Pilot execution,Exception,17,9
+20,2026-01-20,B04,Pilot execution,Receiving,37,26
+20,2026-01-20,B04,Pilot execution,Putaway,87,87
+20,2026-01-20,B04,Pilot execution,Priority,29,16
+20,2026-01-20,B04,Pilot execution,Exception,17,10
+21,2026-01-21,B04,Validation,Receiving,37,28
+21,2026-01-21,B04,Validation,Putaway,87,80
+21,2026-01-21,B04,Validation,Priority,29,15
+21,2026-01-21,B04,Validation,Exception,17,9
+22,2026-01-22,B04,Validation,Receiving,37,26
+22,2026-01-22,B04,Validation,Putaway,87,87
+22,2026-01-22,B04,Validation,Priority,29,16
+22,2026-01-22,B04,Validation,Exception,17,10
+23,2026-01-23,B04,Validation,Receiving,37,29
+23,2026-01-23,B04,Validation,Putaway,87,82
+23,2026-01-23,B04,Validation,Priority,29,15
+23,2026-01-23,B04,Validation,Exception,17,10
+24,2026-01-24,B04,Validation,Receiving,37,25
+24,2026-01-24,B04,Validation,Putaway,87,87
+24,2026-01-24,B04,Validation,Priority,29,16
+24,2026-01-24,B04,Validation,Exception,17,10
+25,2026-01-25,B04,Validation,Receiving,37,23
+25,2026-01-25,B04,Validation,Putaway,87,87
+25,2026-01-25,B04,Validation,Priority,29,16
+25,2026-01-25,B04,Validation,Exception,17,10
+26,2026-01-26,B04,Validation,Receiving,37,27
+26,2026-01-26,B04,Validation,Putaway,87,81
+26,2026-01-26,B04,Validation,Priority,29,15
+26,2026-01-26,B04,Validation,Exception,17,10
+27,2026-01-27,B04,Validation,Receiving,37,27
+27,2026-01-27,B04,Validation,Putaway,87,87
+27,2026-01-27,B04,Validation,Priority,29,16
+27,2026-01-27,B04,Validation,Exception,17,10
+28,2026-01-28,B04,Validation,Receiving,37,25
+28,2026-01-28,B04,Validation,Putaway,87,77
+28,2026-01-28,B04,Validation,Priority,29,14
+28,2026-01-28,B04,Validation,Exception,17,9
+29,2026-01-29,B04,Validation,Receiving,37,24
+29,2026-01-29,B04,Validation,Putaway,87,86
+29,2026-01-29,B04,Validation,Priority,29,16
+29,2026-01-29,B04,Validation,Exception,17,10
+30,2026-01-30,B04,Validation,Receiving,37,23
+30,2026-01-30,B04,Validation,Putaway,87,78
+30,2026-01-30,B04,Validation,Priority,29,14
+30,2026-01-30,B04,Validation,Exception,17,9
+1,2026-01-01,B05,Assessment,Receiving,42,27
+1,2026-01-01,B05,Assessment,Putaway,97,95
+1,2026-01-01,B05,Assessment,Priority,32,17
+1,2026-01-01,B05,Assessment,Exception,19,11
+2,2026-01-02,B05,Assessment,Receiving,42,25
+2,2026-01-02,B05,Assessment,Putaway,97,88
+2,2026-01-02,B05,Assessment,Priority,32,16
+2,2026-01-02,B05,Assessment,Exception,19,10
+3,2026-01-03,B05,Assessment,Receiving,42,25
+3,2026-01-03,B05,Assessment,Putaway,97,98
+3,2026-01-03,B05,Assessment,Priority,32,18
+3,2026-01-03,B05,Assessment,Exception,19,11
+4,2026-01-04,B05,Assessment,Receiving,42,27
+4,2026-01-04,B05,Assessment,Putaway,97,92
+4,2026-01-04,B05,Assessment,Priority,32,17
+4,2026-01-04,B05,Assessment,Exception,19,11
+5,2026-01-05,B05,Assessment,Receiving,42,29
+5,2026-01-05,B05,Assessment,Putaway,97,90
+5,2026-01-05,B05,Assessment,Priority,32,16
+5,2026-01-05,B05,Assessment,Exception,19,10
+6,2026-01-06,B05,Preparation,Receiving,42,30
+6,2026-01-06,B05,Preparation,Putaway,97,93
+6,2026-01-06,B05,Preparation,Priority,32,17
+6,2026-01-06,B05,Preparation,Exception,19,11
+7,2026-01-07,B05,Preparation,Receiving,42,31
+7,2026-01-07,B05,Preparation,Putaway,97,89
+7,2026-01-07,B05,Preparation,Priority,32,16
+7,2026-01-07,B05,Preparation,Exception,19,10
+8,2026-01-08,B05,Preparation,Receiving,42,27
+8,2026-01-08,B05,Preparation,Putaway,97,88
+8,2026-01-08,B05,Preparation,Priority,32,16
+8,2026-01-08,B05,Preparation,Exception,19,10
+9,2026-01-09,B05,Preparation,Receiving,42,25
+9,2026-01-09,B05,Preparation,Putaway,97,88
+9,2026-01-09,B05,Preparation,Priority,32,16
+9,2026-01-09,B05,Preparation,Exception,19,10
+10,2026-01-10,B05,Preparation,Receiving,42,31
+10,2026-01-10,B05,Preparation,Putaway,97,90
+10,2026-01-10,B05,Preparation,Priority,32,17
+10,2026-01-10,B05,Preparation,Exception,19,11
+11,2026-01-11,B05,Pilot execution,Receiving,42,27
+11,2026-01-11,B05,Pilot execution,Putaway,97,98
+11,2026-01-11,B05,Pilot execution,Priority,32,18
+11,2026-01-11,B05,Pilot execution,Exception,19,11
+12,2026-01-12,B05,Pilot execution,Receiving,42,30
+12,2026-01-12,B05,Pilot execution,Putaway,97,97
+12,2026-01-12,B05,Pilot execution,Priority,32,18
+12,2026-01-12,B05,Pilot execution,Exception,19,11
+13,2026-01-13,B05,Pilot execution,Receiving,42,28
+13,2026-01-13,B05,Pilot execution,Putaway,97,94
+13,2026-01-13,B05,Pilot execution,Priority,32,17
+13,2026-01-13,B05,Pilot execution,Exception,19,11
+14,2026-01-14,B05,Pilot execution,Receiving,42,29
+14,2026-01-14,B05,Pilot execution,Putaway,97,94
+14,2026-01-14,B05,Pilot execution,Priority,32,17
+14,2026-01-14,B05,Pilot execution,Exception,19,11
+15,2026-01-15,B05,Pilot execution,Receiving,42,29
+15,2026-01-15,B05,Pilot execution,Putaway,97,90
+15,2026-01-15,B05,Pilot execution,Priority,32,16
+15,2026-01-15,B05,Pilot execution,Exception,19,11
+16,2026-01-16,B05,Pilot execution,Receiving,42,31
+16,2026-01-16,B05,Pilot execution,Putaway,97,96
+16,2026-01-16,B05,Pilot execution,Priority,32,18
+16,2026-01-16,B05,Pilot execution,Exception,19,11
+17,2026-01-17,B05,Pilot execution,Receiving,42,31
+17,2026-01-17,B05,Pilot execution,Putaway,97,96
+17,2026-01-17,B05,Pilot execution,Priority,32,18
+17,2026-01-17,B05,Pilot execution,Exception,19,11
+18,2026-01-18,B05,Pilot execution,Receiving,42,28
+18,2026-01-18,B05,Pilot execution,Putaway,97,90
+18,2026-01-18,B05,Pilot execution,Priority,32,16
+18,2026-01-18,B05,Pilot execution,Exception,19,11
+19,2026-01-19,B05,Pilot execution,Receiving,42,31
+19,2026-01-19,B05,Pilot execution,Putaway,97,93
+19,2026-01-19,B05,Pilot execution,Priority,32,17
+19,2026-01-19,B05,Pilot execution,Exception,19,11
+20,2026-01-20,B05,Pilot execution,Receiving,42,28
+20,2026-01-20,B05,Pilot execution,Putaway,97,97
+20,2026-01-20,B05,Pilot execution,Priority,32,18
+20,2026-01-20,B05,Pilot execution,Exception,19,11
+21,2026-01-21,B05,Validation,Receiving,42,29
+21,2026-01-21,B05,Validation,Putaway,97,88
+21,2026-01-21,B05,Validation,Priority,32,16
+21,2026-01-21,B05,Validation,Exception,19,10
+22,2026-01-22,B05,Validation,Receiving,42,27
+22,2026-01-22,B05,Validation,Putaway,97,97
+22,2026-01-22,B05,Validation,Priority,32,18
+22,2026-01-22,B05,Validation,Exception,19,11
+23,2026-01-23,B05,Validation,Receiving,42,28
+23,2026-01-23,B05,Validation,Putaway,97,96
+23,2026-01-23,B05,Validation,Priority,32,17
+23,2026-01-23,B05,Validation,Exception,19,11
+24,2026-01-24,B05,Validation,Receiving,42,27
+24,2026-01-24,B05,Validation,Putaway,97,98
+24,2026-01-24,B05,Validation,Priority,32,18
+24,2026-01-24,B05,Validation,Exception,19,11
+25,2026-01-25,B05,Validation,Receiving,42,31
+25,2026-01-25,B05,Validation,Putaway,97,95
+25,2026-01-25,B05,Validation,Priority,32,17
+25,2026-01-25,B05,Validation,Exception,19,11
+26,2026-01-26,B05,Validation,Receiving,42,30
+26,2026-01-26,B05,Validation,Putaway,97,97
+26,2026-01-26,B05,Validation,Priority,32,18
+26,2026-01-26,B05,Validation,Exception,19,11
+27,2026-01-27,B05,Validation,Receiving,42,25
+27,2026-01-27,B05,Validation,Putaway,97,91
+27,2026-01-27,B05,Validation,Priority,32,17
+27,2026-01-27,B05,Validation,Exception,19,11
+28,2026-01-28,B05,Validation,Receiving,42,26
+28,2026-01-28,B05,Validation,Putaway,97,90
+28,2026-01-28,B05,Validation,Priority,32,17
+28,2026-01-28,B05,Validation,Exception,19,11
+29,2026-01-29,B05,Validation,Receiving,42,28
+29,2026-01-29,B05,Validation,Putaway,97,90
+29,2026-01-29,B05,Validation,Priority,32,16
+29,2026-01-29,B05,Validation,Exception,19,10
+30,2026-01-30,B05,Validation,Receiving,42,25
+30,2026-01-30,B05,Validation,Putaway,97,88
+30,2026-01-30,B05,Validation,Priority,32,16
+30,2026-01-30,B05,Validation,Exception,19,10
+1,2026-01-01,B06,Assessment,Receiving,34,21
+1,2026-01-01,B06,Assessment,Putaway,79,77
+1,2026-01-01,B06,Assessment,Priority,26,14
+1,2026-01-01,B06,Assessment,Exception,16,9
+2,2026-01-02,B06,Assessment,Receiving,34,24
+2,2026-01-02,B06,Assessment,Putaway,79,70
+2,2026-01-02,B06,Assessment,Priority,26,13
+2,2026-01-02,B06,Assessment,Exception,16,8
+3,2026-01-03,B06,Assessment,Receiving,34,23
+3,2026-01-03,B06,Assessment,Putaway,79,73
+3,2026-01-03,B06,Assessment,Priority,26,13
+3,2026-01-03,B06,Assessment,Exception,16,8
+4,2026-01-04,B06,Assessment,Receiving,34,22
+4,2026-01-04,B06,Assessment,Putaway,79,81
+4,2026-01-04,B06,Assessment,Priority,26,15
+4,2026-01-04,B06,Assessment,Exception,16,9
+5,2026-01-05,B06,Assessment,Receiving,34,22
+5,2026-01-05,B06,Assessment,Putaway,79,75
+5,2026-01-05,B06,Assessment,Priority,26,14
+5,2026-01-05,B06,Assessment,Exception,16,9
+6,2026-01-06,B06,Preparation,Receiving,34,20
+6,2026-01-06,B06,Preparation,Putaway,79,73
+6,2026-01-06,B06,Preparation,Priority,26,13
+6,2026-01-06,B06,Preparation,Exception,16,9
+7,2026-01-07,B06,Preparation,Receiving,34,24
+7,2026-01-07,B06,Preparation,Putaway,79,77
+7,2026-01-07,B06,Preparation,Priority,26,14
+7,2026-01-07,B06,Preparation,Exception,16,9
+8,2026-01-08,B06,Preparation,Receiving,34,26
+8,2026-01-08,B06,Preparation,Putaway,79,80
+8,2026-01-08,B06,Preparation,Priority,26,15
+8,2026-01-08,B06,Preparation,Exception,16,9
+9,2026-01-09,B06,Preparation,Receiving,34,26
+9,2026-01-09,B06,Preparation,Putaway,79,71
+9,2026-01-09,B06,Preparation,Priority,26,13
+9,2026-01-09,B06,Preparation,Exception,16,8
+10,2026-01-10,B06,Preparation,Receiving,34,24
+10,2026-01-10,B06,Preparation,Putaway,79,71
+10,2026-01-10,B06,Preparation,Priority,26,13
+10,2026-01-10,B06,Preparation,Exception,16,8
+11,2026-01-11,B06,Pilot execution,Receiving,34,26
+11,2026-01-11,B06,Pilot execution,Putaway,79,80
+11,2026-01-11,B06,Pilot execution,Priority,26,14
+11,2026-01-11,B06,Pilot execution,Exception,16,9
+12,2026-01-12,B06,Pilot execution,Receiving,34,20
+12,2026-01-12,B06,Pilot execution,Putaway,79,74
+12,2026-01-12,B06,Pilot execution,Priority,26,13
+12,2026-01-12,B06,Pilot execution,Exception,16,9
+13,2026-01-13,B06,Pilot execution,Receiving,34,22
+13,2026-01-13,B06,Pilot execution,Putaway,79,75
+13,2026-01-13,B06,Pilot execution,Priority,26,14
+13,2026-01-13,B06,Pilot execution,Exception,16,9
+14,2026-01-14,B06,Pilot execution,Receiving,34,23
+14,2026-01-14,B06,Pilot execution,Putaway,79,79
+14,2026-01-14,B06,Pilot execution,Priority,26,14
+14,2026-01-14,B06,Pilot execution,Exception,16,9
+15,2026-01-15,B06,Pilot execution,Receiving,34,23
+15,2026-01-15,B06,Pilot execution,Putaway,79,78
+15,2026-01-15,B06,Pilot execution,Priority,26,14
+15,2026-01-15,B06,Pilot execution,Exception,16,9
+16,2026-01-16,B06,Pilot execution,Receiving,34,24
+16,2026-01-16,B06,Pilot execution,Putaway,79,80
+16,2026-01-16,B06,Pilot execution,Priority,26,15
+16,2026-01-16,B06,Pilot execution,Exception,16,9
+17,2026-01-17,B06,Pilot execution,Receiving,34,24
+17,2026-01-17,B06,Pilot execution,Putaway,79,75
+17,2026-01-17,B06,Pilot execution,Priority,26,14
+17,2026-01-17,B06,Pilot execution,Exception,16,9
+18,2026-01-18,B06,Pilot execution,Receiving,34,22
+18,2026-01-18,B06,Pilot execution,Putaway,79,75
+18,2026-01-18,B06,Pilot execution,Priority,26,14
+18,2026-01-18,B06,Pilot execution,Exception,16,9
+19,2026-01-19,B06,Pilot execution,Receiving,34,25
+19,2026-01-19,B06,Pilot execution,Putaway,79,71
+19,2026-01-19,B06,Pilot execution,Priority,26,13
+19,2026-01-19,B06,Pilot execution,Exception,16,8
+20,2026-01-20,B06,Pilot execution,Receiving,34,25
+20,2026-01-20,B06,Pilot execution,Putaway,79,75
+20,2026-01-20,B06,Pilot execution,Priority,26,14
+20,2026-01-20,B06,Pilot execution,Exception,16,9
+21,2026-01-21,B06,Validation,Receiving,34,25
+21,2026-01-21,B06,Validation,Putaway,79,73
+21,2026-01-21,B06,Validation,Priority,26,13
+21,2026-01-21,B06,Validation,Exception,16,9
+22,2026-01-22,B06,Validation,Receiving,34,25
+22,2026-01-22,B06,Validation,Putaway,79,73
+22,2026-01-22,B06,Validation,Priority,26,13
+22,2026-01-22,B06,Validation,Exception,16,9
+23,2026-01-23,B06,Validation,Receiving,34,26
+23,2026-01-23,B06,Validation,Putaway,79,80
+23,2026-01-23,B06,Validation,Priority,26,14
+23,2026-01-23,B06,Validation,Exception,16,9
+24,2026-01-24,B06,Validation,Receiving,34,20
+24,2026-01-24,B06,Validation,Putaway,79,80
+24,2026-01-24,B06,Validation,Priority,26,15
+24,2026-01-24,B06,Validation,Exception,16,9
+25,2026-01-25,B06,Validation,Receiving,34,21
+25,2026-01-25,B06,Validation,Putaway,79,76
+25,2026-01-25,B06,Validation,Priority,26,14
+25,2026-01-25,B06,Validation,Exception,16,9
+26,2026-01-26,B06,Validation,Receiving,34,20
+26,2026-01-26,B06,Validation,Putaway,79,76
+26,2026-01-26,B06,Validation,Priority,26,14
+26,2026-01-26,B06,Validation,Exception,16,9
+27,2026-01-27,B06,Validation,Receiving,34,26
+27,2026-01-27,B06,Validation,Putaway,79,77
+27,2026-01-27,B06,Validation,Priority,26,14
+27,2026-01-27,B06,Validation,Exception,16,9
+28,2026-01-28,B06,Validation,Receiving,34,21
+28,2026-01-28,B06,Validation,Putaway,79,73
+28,2026-01-28,B06,Validation,Priority,26,13
+28,2026-01-28,B06,Validation,Exception,16,9
+29,2026-01-29,B06,Validation,Receiving,34,23
+29,2026-01-29,B06,Validation,Putaway,79,70
+29,2026-01-29,B06,Validation,Priority,26,13
+29,2026-01-29,B06,Validation,Exception,16,8
+30,2026-01-30,B06,Validation,Receiving,34,25
+30,2026-01-30,B06,Validation,Putaway,79,75
+30,2026-01-30,B06,Validation,Priority,26,14
+30,2026-01-30,B06,Validation,Exception,16,9

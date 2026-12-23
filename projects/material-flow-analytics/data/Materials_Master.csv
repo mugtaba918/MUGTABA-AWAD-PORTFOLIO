@@ -1,0 +1,101 @@
+﻿Material_ID,Material_Description,Material_Category,Unit_of_Measure,Reorder_Point,Standard_Lead_Time_Days
+MAT-0001,Network Switch,Networking,EA,40,15
+MAT-0002,Rack Server Component,Hardware,EA,24,19
+MAT-0003,Power Distribution Unit,Electrical,EA,37,6
+MAT-0004,Cooling Fan,Cooling,EA,29,21
+MAT-0005,Power Cable Reel (100 m),Cabling,M,38,17
+MAT-0006,Blanking Panel,Rack Components,EA,10,18
+MAT-0007,Fiber Optic Transceiver,Networking,EA,28,9
+MAT-0008,Server Rail Kit,Hardware,EA,47,17
+MAT-0009,Circuit Breaker,Electrical,EA,23,18
+MAT-0010,Temperature Sensor,Cooling,EA,25,11
+MAT-0011,Fiber Optic Cable (3 m),Cabling,M,30,19
+MAT-0012,Rack Shelf,Rack Components,EA,44,18
+MAT-0013,Fiber Optic Transceiver,Networking,EA,34,5
+MAT-0014,Mounting Bracket,Hardware,EA,37,9
+MAT-0015,Power Distribution Unit,Electrical,EA,49,10
+MAT-0016,Cooling Unit Filter,Cooling,EA,36,17
+MAT-0017,Patch Cable (5 m),Cabling,M,21,11
+MAT-0018,Cable Management Arm,Rack Components,EA,7,12
+MAT-0019,Network Switch,Networking,EA,39,15
+MAT-0020,Mounting Bracket,Hardware,EA,39,9
+MAT-0021,UPS Module,Electrical,EA,23,8
+MAT-0022,Cooling Unit Filter,Cooling,EA,22,3
+MAT-0023,CAT6 Network Cable (100 m),Cabling,M,13,11
+MAT-0024,Rack Shelf,Rack Components,EA,36,11
+MAT-0025,Fiber Optic Transceiver,Networking,EA,15,13
+MAT-0026,Drive Caddy,Hardware,EA,48,10
+MAT-0027,Power Distribution Unit,Electrical,EA,43,14
+MAT-0028,Temperature Sensor,Cooling,EA,9,8
+MAT-0029,Patch Cable (100 m),Cabling,M,25,18
+MAT-0030,Rack Door,Rack Components,EA,22,19
+MAT-0031,Fiber Optic Transceiver,Networking,EA,16,15
+MAT-0032,Drive Caddy,Hardware,EA,11,18
+MAT-0033,Power Distribution Unit,Electrical,EA,42,2
+MAT-0034,Cooling Unit Filter,Cooling,EA,41,17
+MAT-0035,Power Cable Reel (10 m),Cabling,M,37,7
+MAT-0036,Rack Door,Rack Components,EA,30,11
+MAT-0037,Network Adapter,Networking,EA,31,2
+MAT-0038,Server Rail Kit,Hardware,EA,16,4
+MAT-0039,Power Cable,Electrical,EA,35,15
+MAT-0040,Airflow Panel,Cooling,EA,44,13
+MAT-0041,Fiber Optic Cable (100 m),Cabling,M,31,14
+MAT-0042,Blanking Panel,Rack Components,EA,30,3
+MAT-0043,Network Adapter,Networking,EA,41,8
+MAT-0044,Drive Caddy,Hardware,EA,6,8
+MAT-0045,Power Cable,Electrical,EA,50,6
+MAT-0046,Airflow Panel,Cooling,EA,23,21
+MAT-0047,Patch Cable (3 m),Cabling,M,15,18
+MAT-0048,Rack Shelf,Rack Components,EA,44,7
+MAT-0049,Patch Panel,Networking,EA,18,10
+MAT-0050,Drive Caddy,Hardware,EA,10,13
+MAT-0051,Circuit Breaker,Electrical,EA,41,21
+MAT-0052,Temperature Sensor,Cooling,EA,23,10
+MAT-0053,CAT6 Network Cable (100 m),Cabling,M,19,5
+MAT-0054,Cable Management Arm,Rack Components,EA,6,4
+MAT-0055,Network Switch,Networking,EA,40,16
+MAT-0056,Drive Caddy,Hardware,EA,26,16
+MAT-0057,Power Distribution Unit,Electrical,EA,46,12
+MAT-0058,Cooling Unit Filter,Cooling,EA,12,11
+MAT-0059,Power Cable Reel (10 m),Cabling,M,25,5
+MAT-0060,Cable Management Arm,Rack Components,EA,15,8
+MAT-0061,Network Adapter,Networking,EA,33,14
+MAT-0062,Rack Server Component,Hardware,EA,49,3
+MAT-0063,Power Cable,Electrical,EA,10,8
+MAT-0064,Cooling Unit Filter,Cooling,EA,21,20
+MAT-0065,CAT6 Network Cable (100 m),Cabling,M,26,7
+MAT-0066,Rack Door,Rack Components,EA,49,7
+MAT-0067,Patch Panel,Networking,EA,17,16
+MAT-0068,Mounting Bracket,Hardware,EA,25,16
+MAT-0069,Power Cable,Electrical,EA,8,3
+MAT-0070,Airflow Panel,Cooling,EA,46,4
+MAT-0071,CAT6 Network Cable (100 m),Cabling,M,14,16
+MAT-0072,Cable Management Arm,Rack Components,EA,42,13
+MAT-0073,Network Adapter,Networking,EA,13,11
+MAT-0074,Mounting Bracket,Hardware,EA,5,17
+MAT-0075,Power Cable,Electrical,EA,38,15
+MAT-0076,Airflow Panel,Cooling,EA,19,14
+MAT-0077,Fiber Optic Cable (30 m),Cabling,M,9,14
+MAT-0078,Blanking Panel,Rack Components,EA,8,17
+MAT-0079,Fiber Optic Transceiver,Networking,EA,41,2
+MAT-0080,Server Rail Kit,Hardware,EA,27,5
+MAT-0081,Power Cable,Electrical,EA,35,4
+MAT-0082,Temperature Sensor,Cooling,EA,9,5
+MAT-0083,Power Cable Reel (100 m),Cabling,M,12,7
+MAT-0084,Rack Door,Rack Components,EA,50,13
+MAT-0085,Fiber Optic Transceiver,Networking,EA,20,14
+MAT-0086,Drive Caddy,Hardware,EA,18,2
+MAT-0087,Power Distribution Unit,Electrical,EA,49,10
+MAT-0088,Airflow Panel,Cooling,EA,26,17
+MAT-0089,Fiber Optic Cable (3 m),Cabling,M,17,11
+MAT-0090,Blanking Panel,Rack Components,EA,27,10
+MAT-0091,Patch Panel,Networking,EA,12,13
+MAT-0092,Drive Caddy,Hardware,EA,26,18
+MAT-0093,Power Cable,Electrical,EA,48,8
+MAT-0094,Temperature Sensor,Cooling,EA,28,18
+MAT-0095,CAT6 Network Cable (5 m),Cabling,M,5,9
+MAT-0096,Rack Door,Rack Components,EA,5,19
+MAT-0097,Network Adapter,Networking,EA,11,8
+MAT-0098,Drive Caddy,Hardware,EA,19,4
+MAT-0099,Circuit Breaker,Electrical,EA,35,4
+MAT-0100,Airflow Panel,Cooling,EA,16,15

@@ -16,6 +16,77 @@
 
 
 <body>
+  <script>
+(() => {
+    const orbit = document.querySelector(".skills-orbit");
+
+
+    if (!orbit) return;
+
+
+    const skills = [...orbit.querySelectorAll(".orbit-skill")];
+    if (!skills.length) return;
+
+
+    orbit.style.setProperty("animation", "none", "important");
+    orbit.style.setProperty("outline", "none", "important");
+
+
+    const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    );
+
+
+    let start;
+
+
+    function rotateSkills(time) {
+        if (start === undefined) start = time;
+
+
+        const rotation = reducedMotion.matches
+            ? 0
+            : (time - start) / 30000 * 360;
+
+
+        orbit.style.setProperty("--solar-spin", rotation + "deg");
+
+
+        skills.forEach((skill, index) => {
+            const angle =
+                (rotation + index * 360 / skills.length - 90)
+Math.PI / 180;
+
+
+            const x = 50 + 31 * Math.cos(angle);
+            const y = 50 + 31 * Math.sin(angle);
+
+
+            skill.style.setProperty("position", "absolute", "important");
+            skill.style.setProperty("left", x + "%", "important");
+            skill.style.setProperty("top", y + "%", "important");
+            skill.style.setProperty("right", "auto", "important");
+            skill.style.setProperty("bottom", "auto", "important");
+
+
+            skill.style.setProperty(
+                "transform",
+                "translate(-50%, -50%)",
+                "important"
+            );
+
+
+            skill.style.setProperty("animation", "none", "important");
+        });
+
+
+        requestAnimationFrame(rotateSkills);
+    }
+
+
+    requestAnimationFrame(rotateSkills);
+})();
+</script>
 
 
   <!-- HERO BANNER -->
@@ -45,9 +116,9 @@
     <a href="blank1.html">About</a>
     <a href="blank2.html">Skills</a>
     <a href="blank3.html">Experiences</a>
-    <a href="blank.html?section=Projects">Projects</a>
-    <a href="blank.html?section=Resume">Resume</a>
-    <a href="blank.html?section=Dashboard">Dashboard</a>
+    <a href="blank.html?section=Projects&v=2">Projects</a>
+    <a href="Resume.html">Resume</a>
+    <a href="dashboards/index.html">Dashboard</a>
     
 </nav>
   </header>

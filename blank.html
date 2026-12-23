@@ -203,28 +203,33 @@
 
     if (section === "Projects") {
         page.innerHTML = `
-            <section class="contact-card">
-                <h1>Projects</h1>
+    <section class="contact-card">
+        <h1>Projects</h1>
 
 
-                <a class="contact-item" href="projects/material-flow-analytics/index.html">
-                    <span class="contact-info">
-                        <small>Project 01</small>
-                        Material Searching &amp; Lost Time Optimization →
-                    </span>
-                </a>
+        <a class="contact-item" href="projects/material-flow-analytics/index.html">
+            <span class="contact-info">
+                <small>Project 01</small>
+                Material Searching &amp; Lost Time Optimization →
+            </span>
+        </a>
 
 
-                <div class="contact-item">
-                    <span class="contact-info">
-                        <small>Project 02</small>
-                        Coming Soon
-                    </span>
-                </div>
+        <a class="contact-item" href="projects/dock-capacity-optimization/index.html">
+            <span class="contact-info">
+                <small>Project 02</small>
+                Dock Capacity Recovery &amp; Material Flow Optimization →
+            </span>
+        </a>
 
 
-                <a href="index.html" class="back-home">← Back to Home</a>
-            </section>
+        <a href="index.html" style="display:inline-block; margin-top:20px; padding:12px 25px; background:#39d9f5; color:#07111f; border-radius:25px; text-decoration:none; font-weight:bold;">
+            ← Back to Home
+        </a>
+
+
+    </section>
+    
         `;
     } else if (section !== "Contact") {
         page.innerHTML = `

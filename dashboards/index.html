@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Interactive Operations Dashboard</title>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+
+<style>
+{
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    background: #07111f;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    padding: 30px;
+    background: #10243b;
+    border-bottom: 2px solid #22d3ee;
+}
+
+
+h1 {
+    color: #22d3ee;
+    font-size: 28px;
+}
+
+
+header p {
+    color: #94a3b8;
+}
+
+
+.back {
+    display: inline-block;
+    padding: 12px 20px;
+    color: #07111f;
+    background: #22d3ee;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.container {
+    max-width: 1500px;
+    margin: auto;
+    padding: 25px;
+}
+
+
+.filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    background: #10243b;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #a7c4d8;
+    font-size: 13px;
+}
+
+
+input, select, button {
+    width: 100%;
+    padding: 12px;
+    background: #07111f;
+    color: white;
+    border: 1px solid #22d3ee;
+    border-radius: 7px;
+    color-scheme: dark;
+}
+
+
+button {
+    background: #22d3ee;
+    color: #07111f;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+
+.kpi {
+    background: linear-gradient(135deg, #10243b, #123952);
+    border: 1px solid #28516b;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+
+.kpi span {
+    display: block;
+    color: #a7c4d8;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+
+.kpi strong {
+    color: #22d3ee;
+    font-size: 30px;
+}
+
+
+.charts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+    gap: 20px;
+}
+
+
+.chart-card {
+    background: #10243b;
+    border: 1px solid #28516b;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+
+.chart-card h3 {
+    font-size: 16px;
+    margin-top: 0;
+}
+
+
+.chart-box {
+    position: relative;
+    height: 300px;
+}
+
+
+#message {
+    padding: 15px;
+    margin-bottom: 20px;
+    background: #10243b;
+    border-radius: 8px;
+    color: #22d3ee;
+    overflow-wrap: anywhere;
+}
+
+
+.notice {
+    background: #10243b;
+    border-left: 3px solid #22d3ee;
+    padding: 20px;
+    margin-top: 25px;
+    color: #a7c4d8;
+    line-height: 1.7;
+}
+
+
+footer {
+    text-align: center;
+    color: #94a3b8;
+    padding: 30px;
+}
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+    <a class="back" href="../index.html">
+        ← Return to Home
+    </a>
+
+
+    <h1>Material Searching &amp; Lost Time Optimization</h1>
+
+
+    <p>Project 01 | Interactive Operations Analytics Dashboard</p>
+</header>
+
+
+<div class="container">
+
+
+<div id="message">Loading CSV datasets...</div>
+
+
+<div class="filters">
+
+
+    <div>
+        <label>Start Date</label>
+        <input type="date" id="startDate">
+    </div>
+
+
+    <div>
+        <label>End Date</label>
+        <input type="date" id="endDate">
+    </div>
+
+
+    <div>
+        <label>Team</label>
+        <select id="teamFilter">
+            <option value="">All Teams</option>
+        </select>
+    </div>
+
+
+    <div>
+        <label>Material Category</label>
+        <select id="categoryFilter">
+            <option value="">All Categories</option>
+        </select>
+    </div>
+
+
+    <div>
+        <label>Dashboard Controls</label>
+        <button id="resetButton">Reset Filters</button>
+    </div>
+
+
+</div>
+
+
+<div class="kpis">
+
+
+    <div class="kpi">
+        <span>Total Searches</span>
+        <strong id="searchCount">—</strong>
+    </div>
+
+
+    <div class="kpi">
+        <span>Total Search Time</span>
+        <strong id="searchHours">—</strong>
+    </div>
+
+
+    <div class="kpi">
+        <span>Average Search Time</span>
+        <strong id="averageTime">—</strong>
+    </div>
+
+
+    <div class="kpi">
+        <span>Material Found Rate</span>
+        <strong id="foundRate">—</strong>
+    </div>
+
+
+    <div class="kpi">
+        <span>Potential Time Savings</span>
+        <strong id="savedTime">—</strong>
+    </div>
+
+
+    <div class="kpi">
+        <span>Total Requests</span>
+        <strong id="requestCount">—</strong>
+    </div>
+
+
+    <div class="kpi">
+        <span>Request Completion</span>
+        <strong id="requestRate">—</strong>
+    </div>
+
+
+    <div class="kpi">
+        <span>Movement Completion</span>
+        <strong id="movementRate">—</strong>
+    </div>
+
+
+</div>
+
+
+<div class="charts">
+
+
+    <div class="chart-card">
+        <h3>Daily Material Search Time</h3>
+        <div class="chart-box">
+            <canvas id="dailyChart"></canvas>
+        </div>
+    </div>
+
+
+    <div class="chart-card">
+        <h3>Search Time by Team</h3>
+        <div class="chart-box">
+            <canvas id="teamChart"></canvas>
+        </div>
+    </div>
+
+
+    <div class="chart-card">
+        <h3>Material Search Outcomes</h3>
+        <div class="chart-box">
+            <canvas id="outcomeChart"></canvas>
+        </div>
+    </div>
+
+
+    <div class="chart-card">
+        <h3>Search Time by Category</h3>
+        <div class="chart-box">
+            <canvas id="categoryChart"></canvas>
+        </div>
+    </div>
+
+
+    <div class="chart-card">
+        <h3>Material Request Status</h3>
+        <div class="chart-box">
+            <canvas id="requestChart"></canvas>
+        </div>
+    </div>
+
+
+    <div class="chart-card">
+        <h3>Inventory Snapshot Status</h3>
+        <div class="chart-box">
+            <canvas id="inventoryChart"></canvas>
+        </div>
+    </div>
+
+
+    <div class="chart-card">
+        <h3>Material Movement Status</h3>
+        <div class="chart-box">
+            <canvas id="movementChart"></canvas>
+        </div>
+    </div>
+
+
+    <div class="chart-card">
+        <h3>Top 10 Materials by Search Time</h3>
+        <div class="chart-box">
+            <canvas id="materialChart"></canvas>
+        </div>
+    </div>
+
+
+</div>
+
+
+<div class="notice">
+    <strong>Data Transparency</strong><br>
+    All datasets are synthetic and used for portfolio demonstration.
+    Potential savings are modeled opportunities, not achieved results.
+    Team filters apply to searches and requests only.
+    Inventory and movements use date and category filters.
+    Inventory counts represent snapshot records.
+</div>
+
+
+</div>
+
+
+<footer>
+    © 2026 MUGTABA AWAD | Professional Analytics Portfolio
+</footer>
+
+
+<script>
+
+
+"use strict";
+
+
+const BASE =
+    "../projects/material-flow-analytics/data/";
+
+
+const data = {};
+const charts = {};
+const materialMap = {};
+const teamMap = {};
+
+
+const palette = [
+    "#22d3ee",
+    "#10b981",
+    "#f59e0b",
+    "#ef4444",
+    "#3b82f6",
+    "#a78bfa"
+];
+
+
+const $ = id => document.getElementById(id);
+
+
+function clean(value) {
+    return String(value ?? "").trim();
+}
+
+
+function number(value) {
+    return Number(clean(value)) || 0;
+}
+
+
+function normalize(value) {
+    return clean(value).toLowerCase();
+}
+
+
+async function readCSV(filename, requiredColumns) {
+
+
+    const response = await fetch(BASE + filename);
+
+
+    if (!response.ok) {
+        throw new Error(
+            filename + " — HTTP " + response.status
+        );
+    }
+
+
+    const raw = await response.text();
+
+
+    const parsed = Papa.parse(
+        raw.replace(/^\uFEFF/, ""),
+        {
+            header: true,
+            skipEmptyLines: "greedy",
+            transformHeader: header => header.trim()
+        }
+    );
+
+
+    const fields = parsed.meta.fields || [];
+
+
+    for (const column of requiredColumns) {
+        if (!fields.includes(column)) {
+            throw new Error(
+                filename + ": missing column " + column
+            );
+        }
+    }
+
+
+    if (parsed.errors.length > 0) {
+        throw new Error(
+            filename + ": " + parsed.errors[0].message
+        );
+    }
+
+
+    return parsed.data;
+}
+
+
+function sum(rows, column) {
+    return rows.reduce(
+        (total, row) => total + number(row[column]),
+        0
+    );
+}
+
+
+function rate(value, total) {
+    if (!total) return "—";
+
+
+    return (value / total * 100).toFixed(1) + "%";
+}
+
+
+function grouped(rows, key, value) {
+
+
+    const result = Object.create(null);
+
+
+    rows.forEach(row => {
+
+
+        const name = clean(key(row)) || "Unknown";
+
+
+        result[name] =
+            (result[name] || 0) + number(value(row));
+
+
+    });
+
+
+    return result;
+}
+
+
+function countStatus(rows, column) {
+    return grouped(rows, row => row[column], () => 1);
+}
+
+
+function filtered(rows, dateField, hasTeam) {
+
+
+    const start = $("startDate").value;
+    const end = $("endDate").value;
+    const team = $("teamFilter").value;
+    const category = $("categoryFilter").value;
+
+
+    return rows.filter(row => {
+
+
+        const date = clean(row[dateField]).slice(0, 10);
+
+
+        if (start && (!date || date < start)) return false;
+        if (end && (!date || date > end)) return false;
+
+
+        if (
+            hasTeam &&
+            team &&
+            clean(row.Team_ID) !== team
+        ) return false;
+
+
+        const material = materialMap[clean(row.Material_ID)];
+
+
+        if (
+            category &&
+            (!material ||
+             clean(material.Material_Category) !== category)
+        ) return false;
+
+
+        return true;
+
+
+    });
+}
+
+
+function renderChart(id, type, values, unit, horizontal) {
+
+
+    if (charts[id]) {
+        charts[id].destroy();
+    }
+
+
+    const labels = Object.keys(values);
+    const numbers = Object.values(values);
+
+
+    const isLine = type === "line";
+    const isPie = type === "doughnut";
+
+
+    charts[id] = new Chart($(id), {
+
+
+        type: type,
+
+
+        data: {
+            labels: labels,
+
+
+            datasets: [{
+                label: unit,
+                data: numbers,
+
+
+                backgroundColor: isLine
+                    ? "rgba(34,211,238,0.15)"
+                    : labels.map((_, index) =>
+                        palette[index % palette.length]),
+
+
+                borderColor: isLine
+                    ? "#22d3ee"
+                    : "#10243b",
+
+
+                borderWidth: 2,
+                tension: 0.3,
+                fill: isLine,
+                borderRadius: 5
+            }]
+        },
+
+
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            indexAxis: horizontal ? "y" : "x",
+
+
+            plugins: {
+                legend: {
+                    display: isPie,
+                    position: "bottom"
+                }
+            },
+
+
+            scales: isPie ? {} : {
+                x: {
+                    beginAtZero: Boolean(horizontal),
+                    grid: {
+                        color: "rgba(148,163,184,0.08)"
+                    }
+                },
+                y: {
+                    beginAtZero: !horizontal,
+                    grid: {
+                        color: "rgba(148,163,184,0.08)"
+                    }
+                }
+            }
+        }
+
+
+    });
+}
+
+
+function updateDashboard() {
+
+
+    const searches = filtered(
+        data.searches, "Search_Date", true
+    );
+
+
+    const requests = filtered(
+        data.requests, "Request_DateTime", true
+    );
+
+
+    const inventory = filtered(
+        data.inventory, "Snapshot_Date", false
+    );
+
+
+    const movements = filtered(
+        data.movements, "Movement_Request_Date", false
+    );
+
+
+    const minutes = sum(
+        searches, "Search_Duration_Minutes"
+    );
+
+
+    const savings = sum(
+        searches, "Potential_Time_Saved_Minutes"
+    );
+
+
+    const found = searches.filter(row =>
+
+
+        ["yes", "true", "1", "found", "y"].includes(
+            normalize(row.Material_Found)
+        )
+
+
+    ).length;
+
+
+    const completedRequests = requests.filter(row =>
+        normalize(row.Request_Status) === "completed"
+    ).length;
+
+
+    const completedMovements = movements.filter(row =>
+        normalize(row.Movement_Status) === "completed"
+    ).length;
+
+
+    $("searchCount").textContent =
+        searches.length.toLocaleString();
+
+
+    $("searchHours").textContent =
+        (minutes / 60).toFixed(1) + " hrs";
+
+
+    $("averageTime").textContent = searches.length
+        ? (minutes / searches.length).toFixed(1) + " min"
+        : "—";
+
+
+    $("foundRate").textContent =
+        rate(found, searches.length);
+
+
+    $("savedTime").textContent =
+        (savings / 60).toFixed(1) + " hrs";
+
+
+    $("requestCount").textContent =
+        requests.length.toLocaleString();
+
+
+    $("requestRate").textContent =
+        rate(completedRequests, requests.length);
+
+
+    $("movementRate").textContent =
+        rate(completedMovements, movements.length);
+
+
+    const daily = grouped(
+        searches,
+        row => clean(row.Search_Date).slice(0, 10),
+        row => row.Search_Duration_Minutes
+    );
+
+
+    const sortedDaily = Object.fromEntries(
+        Object.entries(daily).sort(
+            (a, b) => a[0].localeCompare(b[0])
+        )
+    );
+
+
+    renderChart(
+        "dailyChart", "line", sortedDaily, "Minutes", false
+    );
+
+
+    renderChart(
+        "teamChart",
+        "bar",
+        grouped(
+            searches,
+            row => teamMap[clean(row.Team_ID)] || row.Team_ID,
+            row => row.Search_Duration_Minutes
+        ),
+        "Minutes",
+        true
+    );
+
+
+    renderChart(
+        "outcomeChart",
+        "doughnut",
+        countStatus(searches, "Search_Outcome"),
+        "Searches",
+        false
+    );
+
+
+    renderChart(
+        "categoryChart",
+        "bar",
+        grouped(
+            searches,
+            row => {
+                const material =
+                    materialMap[clean(row.Material_ID)];
+
+
+                return material
+                    ? material.Material_Category
+                    : "Unknown";
+            },
+            row => row.Search_Duration_Minutes
+        ),
+        "Minutes",
+        true
+    );
+
+
+    renderChart(
+        "requestChart",
+        "bar",
+        countStatus(requests, "Request_Status"),
+        "Requests",
+        false
+    );
+
+
+    renderChart(
+        "inventoryChart",
+        "bar",
+        countStatus(inventory, "Stock_Status"),
+        "Snapshot Records",
+        true
+    );
+
+
+    renderChart(
+        "movementChart",
+        "bar",
+        countStatus(movements, "Movement_Status"),
+        "Movements",
+        false
+    );
+
+
+    const topMaterials = Object.fromEntries(
+        Object.entries(
+            grouped(
+                searches,
+                row => row.Material_ID,
+                row => row.Search_Duration_Minutes
+            )
+        )
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 10)
+    );
+
+
+    renderChart(
+        "materialChart",
+        "bar",
+        topMaterials,
+        "Minutes",
+        true
+    );
+
+
+    $("message").textContent =
+        "Dashboard ready | " +
+        searches.length +
+        " search records in current selection";
+}
+
+
+async function initialize() {
+
+
+    try {
+
+
+        if (typeof Papa === "undefined") {
+            throw new Error("Papa Parse library failed to load.");
+        }
+
+
+        if (typeof Chart === "undefined") {
+            throw new Error("Chart.js library failed to load.");
+        }
+
+
+        Chart.defaults.color = "#a7c4d8";
+
+
+        data.searches = await readCSV(
+            "Material_Search_Activities.csv",
+            [
+                "Search_Date",
+                "Material_ID",
+                "Team_ID",
+                "Search_Duration_Minutes",
+                "Potential_Time_Saved_Minutes",
+                "Material_Found",
+                "Search_Outcome"
+            ]
+        );
+
+
+        data.requests = await readCSV(
+            "Material_Requests.csv",
+            [
+                "Material_ID",
+                "Team_ID",
+                "Request_DateTime",
+                "Request_Status"
+            ]
+        );
+
+
+        data.inventory = await readCSV(
+            "Inventory_Snapshots.csv",
+            [
+                "Material_ID",
+                "Snapshot_Date",
+                "Stock_Status"
+            ]
+        );
+
+
+        data.movements = await readCSV(
+            "Material_Movements.csv",
+            [
+                "Material_ID",
+                "Movement_Request_Date",
+                "Movement_Status"
+            ]
+        );
+
+
+        data.materials = await readCSV(
+            "Materials_Master.csv",
+            ["Material_ID", "Material_Category"]
+        );
+
+
+        data.teams = await readCSV(
+            "Teams.csv",
+            ["Team_ID", "Team_Name"]
+        );
+
+
+        data.locations = await readCSV(
+            "Locations.csv",
+            ["Location_ID"]
+        );
+
+
+        data.materials.forEach(row => {
+            materialMap[clean(row.Material_ID)] = row;
+        });
+
+
+        data.teams.forEach(row => {
+
+
+            const id = clean(row.Team_ID);
+            const name = clean(row.Team_Name) || id;
+
+
+            if (!id) return;
+
+
+            teamMap[id] = name;
+
+
+            $("teamFilter").add(new Option(name, id));
+
+
+        });
+
+
+        const categories = [...new Set(
+            data.materials.map(
+                row => clean(row.Material_Category)
+            )
+        )].filter(Boolean).sort();
+
+
+        categories.forEach(category => {
+            $("categoryFilter").add(
+                new Option(category, category)
+            );
+        });
+
+
+        updateDashboard();
+
+
+        const filters = [
+            "startDate",
+            "endDate",
+            "teamFilter",
+            "categoryFilter"
+        ];
+
+
+        filters.forEach(id => {
+            $(id).addEventListener(
+                "change", updateDashboard
+            );
+        });
+
+
+        $("resetButton").addEventListener("click", () => {
+
+
+            filters.forEach(id => {
+                $(id).value = "";
+            });
+
+
+            updateDashboard();
+
+
+        });
+
+
+    } catch (error) {
+
+
+        $("message").style.color = "#ff7777";
+
+
+        $("message").textContent =
+            "Dashboard Error: " + error.message;
+
+
+        console.error(error);
+
+
+    }
+
+
+}
+
+
+initialize();
+
+
+</script>
+
+
+</body>
+</html>

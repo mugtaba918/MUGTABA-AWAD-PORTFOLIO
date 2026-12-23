@@ -1,0 +1,9 @@
+﻿Location_ID,Location_Name,Location_Type,Location_Zone
+WH-01,Main Warehouse,Warehouse,A
+WH-02,Secondary Warehouse,Warehouse,B
+STG-01,Inbound Staging Area,Staging,IN
+STG-02,Outbound Staging Area,Staging,OUT
+DC-01,Data Center Hall A,Data Center,A
+DC-02,Data Center Hall B,Data Center,B
+DC-03,Data Center Support Area,Data Center,SUP
+RET-01,Returns Area,Returns,RET

@@ -13,7 +13,7 @@
 }
 
 
-{
+*{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -495,4 +495,355 @@ footer {
   .content-section {
     padding: 48px 6%;
   }
+}
+/* ===== OPERATIONS ANALYTICS ORBIT ===== */
+
+
+.skills-orbit {
+    --radius: 260px;
+    position: relative !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 850px !important;
+    height: 650px !important;
+    margin: 40px auto !important;
+    overflow: hidden !important;
+    isolation: isolate;
+}
+
+
+/* Fixed center */
+
+
+.skills-orbit .orbit-center {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
+    margin: 0 !important;
+    transform: translate(-50%, -50%) !important;
+    animation: none !important;
+    z-index: 10;
+}
+
+
+/* Rotating cards */
+
+
+.skills-orbit .orbit-skill {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    right: auto !important;
+    bottom: auto !important;
+    margin: 0 !important;
+
+
+    width: 190px !important;
+    height: 85px !important;
+    box-sizing: border-box;
+
+
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+
+    transform-origin: center center;
+    animation: operationsRotation 30s linear infinite !important;
+    z-index: 2;
+}
+
+
+/* Six equally spaced cards */
+
+
+.skills-orbit .skill-one {
+    --angle: 0deg;
+}
+
+
+.skills-orbit .skill-two {
+    --angle: 60deg;
+}
+
+
+.skills-orbit .skill-three {
+    --angle: 120deg;
+}
+
+
+.skills-orbit .skill-four {
+    --angle: 180deg;
+}
+
+
+.skills-orbit .skill-five {
+    --angle: 240deg;
+}
+
+
+.skills-orbit .skill-six {
+    --angle: 300deg;
+}
+
+
+/* Continuous circular movement */
+
+
+@keyframes operationsRotation {
+    from {
+        transform:
+            translate(-50%, -50%)
+            rotate(var(--angle))
+            translateY(calc(-1 * var(--radius)))
+            rotate(calc(-1 * var(--angle)));
+    }
+
+
+    to {
+        transform:
+            translate(-50%, -50%)
+            rotate(calc(var(--angle) + 360deg))
+            translateY(calc(-1 * var(--radius)))
+            rotate(calc(-1 * var(--angle) - 360deg));
+    }
+}
+
+
+/* Tablet screens */
+
+
+@media (max-width: 768px) {
+    .skills-orbit {
+        --radius: 175px;
+        height: 470px !important;
+    }
+
+
+    .skills-orbit .orbit-skill {
+        width: 130px !important;
+        height: 65px !important;
+        font-size: 11px !important;
+    }
+}
+
+
+/* Mobile screens */
+
+
+@media (max-width: 480px) {
+    .skills-orbit {
+        --radius: 110px;
+        height: 340px !important;
+    }
+
+
+    .skills-orbit .orbit-center {
+        width: 90px !important;
+        height: 90px !important;
+        font-size: 10px !important;
+    }
+
+
+    .skills-orbit .orbit-skill {
+        width: 85px !important;
+        height: 55px !important;
+        font-size: 9px !important;
+        padding: 4px !important;
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    .skills-orbit .orbit-skill {
+        animation-play-state: paused !important;
+    }
+}
+/* COMPACT SOLAR SYSTEM DESIGN */
+
+
+@property --solar-spin {
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: true;
+}
+
+
+.welcome-section {
+    padding: 20px 12px !important;
+}
+
+
+.skills-orbit {
+    position: relative !important;
+    display: block !important;
+    width: min(100%, 420px) !important;
+    height: auto !important;
+    aspect-ratio: 3 / 2;
+    margin: 15px auto !important;
+    animation: solarRotation 30s linear infinite !important;
+    transform: none !important;
+    isolation: isolate;
+}
+
+
+/* Orbital ring */
+
+
+.skills-orbit::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 62%;
+    height: 62%;
+    border: 1px solid #39d9f5;
+    border-radius: 50%;
+    box-shadow: 0 0 15px #39d9f540;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+
+/* Connecting solar lines */
+
+
+.skills-orbit::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 62%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: repeating-conic-gradient(
+        from calc(var(--solar-spin) - 1deg),
+        #39d9f590 0deg 2deg,
+        transparent 2deg 60deg
+    );
+    transform: translate(-50%, -50%) scaleY(.6667);
+    pointer-events: none;
+    z-index: 0;
+}
+
+
+/* Central circle */
+
+
+.orbit-center {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    width: 85px !important;
+    height: 85px !important;
+    min-height: 0 !important;
+    padding: 5px !important;
+    transform: translate(-50%, -50%) !important;
+    border-radius: 50% !important;
+    background: linear-gradient(145deg, #164d70, #091e35);
+    box-shadow: 0 0 22px #39d9f560;
+    z-index: 3;
+}
+
+
+/* Skill cards */
+
+
+.orbit-skill {
+    --solar-angle: calc(
+        var(--solar-base-angle) + var(--solar-spin)
+    );
+
+
+    position: absolute !important;
+    top: calc(50% + sin(var(--solar-angle)) * 31%) !important;
+    left: calc(50% + cos(var(--solar-angle)) * 31%) !important;
+    right: auto !important;
+    bottom: auto !important;
+
+
+    width: 26% !important;
+    max-width: 110px !important;
+    min-height: 50px !important;
+    padding: 6px !important;
+
+
+    transform: translate(-50%, -50%) !important;
+    animation: none !important;
+
+
+    border-radius: 12px !important;
+    background: linear-gradient(145deg, #12658c, #102e4a);
+    border: 1px solid #39d9f5;
+    box-shadow: 0 0 12px #39d9f530;
+    z-index: 2;
+}
+
+
+/* Six orbital positions */
+
+
+.skill-one   { --solar-base-angle: -90deg; }
+.skill-two   { --solar-base-angle: -30deg; }
+.skill-three { --solar-base-angle: 30deg; }
+.skill-four  { --solar-base-angle: 90deg; }
+.skill-five  { --solar-base-angle: 150deg; }
+.skill-six   { --solar-base-angle: 210deg; }
+
+
+/* Text and icons */
+
+
+.orbit-skill span,
+.orbit-center strong,
+.orbit-center span {
+    font-size: 10px !important;
+    line-height: 1.2 !important;
+}
+
+
+.orbit-skill svg,
+.orbit-center svg {
+    width: 19px !important;
+    height: 19px !important;
+}
+
+
+/* Continuous circular movement */
+
+
+@keyframes solarRotation {
+    from { --solar-spin: 0deg; }
+    to   { --solar-spin: 360deg; }
+}
+
+
+@media (max-width: 480px) {
+    .orbit-center {
+        width: 62px !important;
+        height: 62px !important;
+    }
+
+
+    .orbit-skill {
+        min-height: 43px !important;
+    }
+
+
+    .orbit-skill span,
+    .orbit-center strong,
+    .orbit-center span {
+        font-size: 8px !important;
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    .skills-orbit {
+        animation: none !important;
+    }
 }
